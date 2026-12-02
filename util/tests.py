@@ -1,11 +1,13 @@
 from decimal import Decimal
 import os
 import pyperclip
+import sys
 import time
 import types
 import typing as t
 import unittest
 from util.colour import *
+import yaml
 
 exc_info_tuple = tuple[t.Type[BaseException], BaseException, types.TracebackType] | tuple[None, None, None]
 
@@ -91,6 +93,7 @@ def run(main: t.Callable[[], t.Optional[tuple[str, t.Any]]], *, skip_on_ci: bool
 
         first_runtime = run_once(main, print_result=True)
         print(f"{cyan("Solution found in")} {green(f"{first_runtime.quantize(Decimal("0.001"))}s")}{cyan(".")}")
+        runtime_output = f"Solution found in {first_runtime.quantize(Decimal("0.001"))}s."
 
         if first_runtime > Decimal(30):
             print(red("Not running multiple benchmarks due to long first runtime."))
@@ -104,9 +107,27 @@ def run(main: t.Callable[[], t.Optional[tuple[str, t.Any]]], *, skip_on_ci: bool
             runtimes = [first_runtime] + [run_once(main) for _ in range(benchmarks - 1)]
             overall_runtime = sum(runtimes) / len(runtimes)
             print(f"{cyan("Solution found in average of")} {green(f"{overall_runtime.quantize(Decimal("0.001"))}s")} {cyan("over")} {green(len(runtimes))} {cyan("benchmarks.")}")
+            runtime_output = f"Solution found in average of {overall_runtime.quantize(Decimal("0.001"))}s over {len(runtimes)} benchmarks."
 
         if os.path.isfile("../../times.txt"):
             with open("../../times.txt", "a") as f:
                 f.write(f"{int(overall_runtime * 1_000_000_000)}\n")
+
+        if os.path.isfile("../../docs/_data/runtimes.yml"):
+            with open("../../docs/_data/runtimes.yml") as f:
+                runtimes_file = yaml.safe_load(f)
+            day = int(os.path.basename(os.getcwd()))
+            part = sys.argv[0].split("Part")[1][0]
+            for d in runtimes_file["runtimes"]:
+                if d["day"] == day:
+                    d[f"part{part}"] = runtime_output
+                    break
+            else:
+                runtimes_file["runtimes"].append({
+                    "day": day,
+                    f"Part{part}": runtime_output
+                })
+            with open("../../docs/_data/runtimes.yml", "w") as f:
+                yaml.safe_dump(runtimes_file, f)
     else:
         exit(1)

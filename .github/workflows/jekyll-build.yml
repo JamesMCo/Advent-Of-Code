@@ -9,13 +9,24 @@ jobs:
     steps:
       - name: 📂 Check-Out Repository
         uses: actions/checkout@v7
+      - name: 🐍 Set Up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+          cache: "pip"
       - name: 💎 Set Up Ruby
         uses: actions/setup-ruby@v1
         with:
           ruby-version: "4.0"
       - name: ⏬ Install Required Packages
         run: |
+          python -m pip install -r requirements.txt
           gem install jekyll
+      - name: 📋 Run Tests and Save Runtimes
+        run: |
+          script -e -c "python test.py --saveruntimes True";
+        env:
+          jamdroid_input_cache_key: ${{ secrets.JAMDROID_INPUT_CACHE_KEY }}
       - name: 🔨 Prepare Solution Pages
         run: |
           for dir in *20[1-9][0-9]/; do

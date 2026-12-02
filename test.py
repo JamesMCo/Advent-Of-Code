@@ -11,6 +11,7 @@ else:
 
 parser = argparse.ArgumentParser(description="Runs either the current year's or a given year's tests", allow_abbrev=False)
 parser.add_argument("year", help="specify which year to test", nargs="?", default=current_year)
+parser.add_argument("--saveruntimes", help="whether to generate docs/_data/runtimes.yml", default=False)
 args = parser.parse_args()
 
 class Day:
@@ -104,6 +105,9 @@ with open(f"docs/_data/{args.year}.yml") as f:
     names = [day["name"] for day in sorted([full_day for full_day in yaml.safe_load(f)], key=lambda x: x["day"] if isinstance(x["day"], int) else 26)]
 
 open("times.txt", "w").close()
+if args.saveruntimes:
+    with open("docs/_data/runtimes.yml", "w") as f:
+        yaml.safe_dump({"year": str(args.year), "runtimes": []}, f)
 
 os.chdir(str(args.year))
 

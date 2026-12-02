@@ -8,6 +8,8 @@
     {%- assign daytext = "Bonus" -%}
     {%- assign puzzlename = "" -%}
     {%- assign lastofyear = false -%}
+    {%- assign runtimep1 = "" -%}
+    {%- assign runtimep2 = "" -%}
 {%- else -%}
     {%- assign daytext = "Day " | append: daydir -%}
     {%- if daydir == "9" -%}
@@ -23,6 +25,13 @@
         {%- assign lastofyear = true -%}
     {%- else -%}
         {%- assign lastofyear = false -%}
+    {%- endif -%}
+    {%- if site.data.runtimes -%}
+        {%- if site.data.runtimes.year == year -%}
+            {%- assign runtimedata = site.data.runtimes.runtimes | find: "day", daydir -%}
+            {%- assign runtimep1 = runtimedata.part1 -%}
+            {%- assign runtimep2 = runtimedata.part2 -%}
+        {%- endif -%}
     {%- endif -%}
 {%- endif -%}
 <!DOCTYPE html>
@@ -58,7 +67,7 @@
                             "components": [
                                 {
                                     "type": 10,
-                                    "content": "# James C. - Advent of Code\n-# _My solutions to the Advent of Code programming challenges_\n\n**{{ year }} - {{ daytext }}{{ cake }}{{ puzzlename }}**\n{% if daydir == "Bonus" or lastofyear == true %}🌟 Solved{% elsif puzzledata.state == 2 %}🌟 Both parts solved{% else %}⭐ First part solved{% endif %} in Python"
+                                    "content": "# James C. - Advent of Code\n-# _My solutions to the Advent of Code programming challenges_\n\n**{{ year }} - {{ daytext }}{{ cake }}{{ puzzlename }}**\n{% if daydir == "Bonus" or lastofyear == true %}🌟 Solved{% elsif puzzledata.state == 2 %}🌟 Both parts solved{% else %}⭐ First part solved{% endif %} in Python{% if runtimep1 %}\n-# {% if puzzledata.state == 2 %}🌟{% else %}⭐{% endif %} Part 1: `{{ runtimep1 }}`{% endif %}{% if runtimep2 %}\n-# 🌟 Part 2: `{{ runtimep2 }}`{% endif %}"
                                 }
                             ],
                             "accessory": {
