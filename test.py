@@ -155,7 +155,7 @@ with open("times.txt") as f:
 
     total_duration = Decimal(total_duration / 1_000_000_000).quantize(Decimal("0.001"))
 
-    if github_summary := os.getenv("GITHUB_STEP_SUMMARY"):
+    if not args.saveruntimes and github_summary := os.getenv("GITHUB_STEP_SUMMARY"):
         sorted_durations.sort()
         ratings = {
             "🟩": sorted_durations[:int(len(sorted_durations) / 4)],
