@@ -56,7 +56,7 @@
         <meta name="twitter:site" content="@MrJamesCo" />
         <meta name="twitter:creator" content="@MrJamesCo" />
 
-        <script id="discord:component-embed" type="application/json">
+        <script id="discord:component-embed" type="application/json">{% capture discordembed %}
             {
                 "component": {
                     "type": 17,
@@ -119,7 +119,7 @@
                     ]
                 }
             }
-        </script>
+        {% endcapture %}{{ discordembed | normalize_whitespace }}</script>
 
         <style>
             /* Custom Jekyll Pygments theme designed to look like Prism Twilight theme
