@@ -118,14 +118,14 @@ def run(main: t.Callable[[], t.Optional[tuple[str, t.Any]]], *, skip_on_ci: bool
                 runtimes_file = yaml.safe_load(f)
             day = int(os.path.basename(os.getcwd()))
             part = sys.argv[0].split("Part")[1][0]
-            for d in runtimes_file["runtimes"]:
+            for i, d in enumerate(runtimes_file["runtimes"]):
                 if d["day"] == day:
                     d[f"part{part}"] = runtime_output
                     break
             else:
                 runtimes_file["runtimes"].append({
                     "day": day,
-                    f"Part{part}": runtime_output
+                    f"part{part}": runtime_output
                 })
             with open("../../docs/_data/runtimes.yml", "w") as f:
                 yaml.safe_dump(runtimes_file, f)
