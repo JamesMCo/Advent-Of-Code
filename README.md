@@ -11,7 +11,7 @@
 [![2023](https://img.shields.io/badge/2023-50/50-brightgreen.svg?style=flat-square)](https://mrjamesco.uk/Advent-Of-Code#2023)
 [![2024](https://img.shields.io/badge/2024-50/50-brightgreen.svg?style=flat-square)](https://mrjamesco.uk/Advent-Of-Code#2024)
 [![2025](https://img.shields.io/badge/2025-24/24-brightgreen.svg?style=flat-square)](https://mrjamesco.uk/Advent-Of-Code#2025)
-[![2026](https://img.shields.io/badge/2026-2/24-red.svg?style=flat-square)](https://mrjamesco.uk/Advent-Of-Code#2026)
+[![2026](https://img.shields.io/badge/2026-4/24-red.svg?style=flat-square)](https://mrjamesco.uk/Advent-Of-Code#2026)
 
 [Advent of Code](http://adventofcode.com) is an annual coding event hosted in December. It's been running since 2015, and so far I've completed years 2017, 2018, and 2020 to 2025. If you want to see my attempted solutions to these problems, then you can do so here.
 
