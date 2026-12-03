@@ -29,20 +29,20 @@ def solve(puzzle_input: list[str]) -> int:
         dx = x2 - x1
         dy = y2 - y1
 
-        if (x1 - dy, y1 + dx) in trees and (x1 + dx - dy, y1 + dx + dy) in trees:
+        if (x1 - dy, y1 + dx) in trees and (x2 - dy, y2 + dx) in trees:
             squares.add(sorted_square(
                 (x1, y1),
                 (x2, y2),
                 (x1 - dy, y1 + dx),
-                (x1 + dx - dy, y1 + dx + dy)
+                (x2 - dy, y2 + dx)
             ))
 
-        if (x1 + dy, y1 - dx) in trees and (x1 + dx + dy, y1 - dx + dy) in trees:
+        if (x1 + dy, y1 - dx) in trees and (x2 + dy, y2 - dx) in trees:
             squares.add(sorted_square(
                 (x1, y1),
                 (x2, y2),
                 (x1 + dy, y1 - dx),
-                (x1 + dx + dy, y1 - dx + dy)
+                (x2 + dy, y2 - dx)
             ))
 
     return len(squares)
