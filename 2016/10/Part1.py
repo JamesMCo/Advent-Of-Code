@@ -9,19 +9,17 @@ sys.path.append(os.path.abspath("../.."))
 import unittest, util.read
 from util.tests import run
 
-botList = {}
-outList = {}
-
 def solve(puzzle_input):
+    botList = {}
+    outList = {}
+
     class Bot:
         def __init__(self, name, output=False):
             self.inventory = []
             self.name = name
             if not output:
-                global botList
                 botList[self.getName()] = self
             else:
-                global outList
                 outList[self.getName()] = self
 
         def accepting_instructions(self):
