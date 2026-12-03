@@ -142,7 +142,7 @@ with open("times.txt") as f:
             dur = "Skipped on CI"
         else:
             total_duration += int(dur)
-            dur = Decimal(int(dur) / 1_000_000_000).quantize(Decimal("0.001"))
+            dur = Decimal(int(dur) / 1_000_000_000).quantize(Decimal("0.000001"))
             sorted_durations.append(dur)
         if part == "1":
             durations[day] = (dur, durations[day][1])
@@ -153,7 +153,7 @@ with open("times.txt") as f:
     elif "25" in durations:
         durations["25"] = (durations["25"][0], "N/A")
 
-    total_duration = Decimal(total_duration / 1_000_000_000).quantize(Decimal("0.001"))
+    total_duration = Decimal(total_duration / 1_000_000_000).quantize(Decimal("0.000001"))
 
     if not args.saveruntimes and (github_summary := os.getenv("GITHUB_STEP_SUMMARY")):
         sorted_durations.sort()

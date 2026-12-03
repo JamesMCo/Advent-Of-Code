@@ -63,7 +63,7 @@ def run_once(main: t.Callable[[], t.Optional[tuple[str, t.Any]]], *, print_resul
     except KeyboardInterrupt:
         end = time.perf_counter_ns()
         seconds = Decimal((end - start) / 1_000_000_000) # ns -> s by dividing by 10^9
-        print(f"{cyan("Solution halted after")} {red(f"{seconds.quantize(Decimal("0.001"))}s")}{cyan(".")}")
+        print(f"{cyan("Solution halted after")} {red(f"{seconds.quantize(Decimal("0.000001"))}s")}{cyan(".")}")
         exit(1)
     end = time.perf_counter_ns()
 
@@ -92,8 +92,8 @@ def run(main: t.Callable[[], t.Optional[tuple[str, t.Any]]], *, skip_on_ci: bool
             return
 
         first_runtime = run_once(main, print_result=True)
-        print(f"{cyan("Solution found in")} {green(f"{first_runtime.quantize(Decimal("0.001"))}s")}{cyan(".")}")
-        runtime_output = f"Solution found in {first_runtime.quantize(Decimal("0.001"))}s."
+        print(f"{cyan("Solution found in")} {green(f"{first_runtime.quantize(Decimal("0.000001"))}s")}{cyan(".")}")
+        runtime_output = f"Solution found in {first_runtime.quantize(Decimal("0.000001"))}s."
 
         if first_runtime > Decimal(30):
             print(red("Not running multiple benchmarks due to long first runtime."))
@@ -106,8 +106,8 @@ def run(main: t.Callable[[], t.Optional[tuple[str, t.Any]]], *, skip_on_ci: bool
                 benchmarks = 100
             runtimes = [first_runtime] + [run_once(main) for _ in range(benchmarks - 1)]
             overall_runtime = sum(runtimes) / len(runtimes)
-            print(f"{cyan("Solution found in average of")} {green(f"{overall_runtime.quantize(Decimal("0.001"))}s")} {cyan("over")} {green(len(runtimes))} {cyan("benchmarks.")}")
-            runtime_output = f"Solution found in average of {overall_runtime.quantize(Decimal("0.001"))}s over {len(runtimes)} benchmarks."
+            print(f"{cyan("Solution found in average of")} {green(f"{overall_runtime.quantize(Decimal("0.000001"))}s")} {cyan("over")} {green(len(runtimes))} {cyan("benchmarks.")}")
+            runtime_output = f"Solution found in average of {overall_runtime.quantize(Decimal("0.000001"))}s over {len(runtimes)} benchmarks."
 
         if os.path.isfile("../../times.txt"):
             with open("../../times.txt", "a") as f:
