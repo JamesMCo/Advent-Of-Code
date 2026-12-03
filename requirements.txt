@@ -6,4 +6,5 @@ pyyaml
 regex
 requests
 shapely
+tqdm
 z3-solver

@@ -3,6 +3,7 @@ import os
 import pyperclip
 import sys
 import time
+from tqdm import trange
 import types
 import typing as t
 import unittest
@@ -104,7 +105,7 @@ def run(main: t.Callable[[], t.Optional[tuple[str, t.Any]]], *, skip_on_ci: bool
                 benchmarks = 10
             else:
                 benchmarks = 100
-            runtimes = [first_runtime] + [run_once(main) for _ in range(benchmarks - 1)]
+            runtimes = [first_runtime] + [run_once(main) for _ in trange(benchmarks - 1, initial=1, total=benchmarks, colour="cyan", leave=False, ncols=70)]
             overall_runtime = sum(runtimes) / len(runtimes)
             print(f"{cyan("Solution found in average of")} {green(f"{overall_runtime.quantize(Decimal("0.000001"))}s")} {cyan("over")} {green(len(runtimes))} {cyan("benchmarks.")}")
             runtime_output = f"Solution found in average of {overall_runtime.quantize(Decimal("0.000001"))}s over {len(runtimes)} benchmarks."
