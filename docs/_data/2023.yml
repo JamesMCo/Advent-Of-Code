@@ -1,75 +1,124 @@
 - day:   1
   name:  "Trebuchet?!"
   state: 2
+  part1: "Solution found in average of 0.001917s over 100 benchmarks."
+  part2: "Solution found in average of 0.004106s over 100 benchmarks."
 - day:   2
   name:  "Cube Conundrum"
   state: 2
+  part1: "Solution found in average of 0.001067s over 100 benchmarks."
+  part2: "Solution found in average of 0.002097s over 100 benchmarks."
 - day:   3
   name:  "Gear Ratios"
   state: 2
+  part1: "Solution found in average of 0.006769s over 100 benchmarks."
+  part2: "Solution found in average of 0.005532s over 100 benchmarks."
 - day:   4
   name:  "Scratchcards"
   state: 2
+  part1: "Solution found in average of 0.003038s over 100 benchmarks."
+  part2: "Solution found in average of 0.002777s over 100 benchmarks."
 - day:   5
   name:  "If You Give A Seed A Fertilizer"
   state: 2
+  part1: "Solution found in average of 0.000855s over 100 benchmarks."
+  part2: "Solution found in average of 0.003473s over 100 benchmarks."
 - day:   6
   name:  "Wait For It"
   state: 2
+  part1: "Solution found in average of 0.000283s over 100 benchmarks."
+  part2: "Solution found in average of 0.000177s over 100 benchmarks."
 - day:   7
   name:  "Camel Cards"
   state: 2
+  part1: "Solution found in average of 0.007231s over 100 benchmarks."
+  part2: "Solution found in average of 0.007990s over 100 benchmarks."
 - day:   8
   name:  "Haunted Wasteland"
   state: 2
+  part1: "Solution found in average of 0.002150s over 100 benchmarks."
+  part2: "Solution found in average of 0.012982s over 100 benchmarks."
 - day:   9
   name:  "Mirage Maintenance"
   state: 2
+  part1: "Solution found in average of 0.003628s over 100 benchmarks."
+  part2: "Solution found in average of 0.003363s over 100 benchmarks."
 - day:   10
   name:  "Pipe Maze"
   state: 2
+  part1: "Solution found in average of 0.010243s over 100 benchmarks."
+  part2: "Solution found in average of 0.512123s over 100 benchmarks."
 - day:   11
   name:  "Cosmic Expansion"
   state: 2
+  part1: "Solution found in average of 0.200749s over 100 benchmarks."
+  part2: "Solution found in average of 0.222701s over 100 benchmarks."
 - day:   12
   name:  "Hot Springs"
   state: 2
+  part1: "Solution found in average of 0.027815s over 100 benchmarks."
+  part2: "Solution found in average of 0.679206s over 100 benchmarks."
 - day:   13
   name:  "Point of Incidence"
   state: 2
+  part1: "Solution found in average of 0.002874s over 100 benchmarks."
+  part2: "Solution found in average of 0.009709s over 100 benchmarks."
 - day:   14
   name:  "Parabolic Reflector Dish"
   state: 2
+  part1: "Solution found in average of 0.007217s over 100 benchmarks."
+  part2: "Solution found in average of 1.744354s over 10 benchmarks."
 - day:   15
   name:  "Lens Library"
   state: 2
+  part1: "Solution found in average of 0.001924s over 100 benchmarks."
+  part2: "Solution found in average of 0.003183s over 100 benchmarks."
 - day:   16
   name:  "The Floor Will Be Lava"
   state: 2
+  part1: "Solution found in average of 0.011584s over 100 benchmarks."
+  part2: "Solution found in average of 1.576459s over 10 benchmarks."
 - day:   17
   name:  "Clumsy Crucible"
   state: 2
+  part1: "Solution found in average of 1.170546s over 10 benchmarks."
+  part2: "Solution found in average of 2.399226s over 10 benchmarks."
 - day:   18
   name:  "Lavaduct Lagoon"
   state: 2
+  part1: "Solution found in average of 0.506637s over 100 benchmarks."
+  part2: "Solution found in average of 0.001017s over 100 benchmarks."
 - day:   19
   name:  "Aplenty"
   state: 2
+  part1: "Solution found in average of 0.002788s over 100 benchmarks."
+  part2: "Solution found in average of 0.070133s over 100 benchmarks."
 - day:   20
   name:  "Pulse Propagation"
   state: 2
+  part1: "Solution found in average of 0.016212s over 100 benchmarks."
+  part2: "Solution found in average of 0.133128s over 100 benchmarks."
 - day:   21
   name:  "Step Counter"
   state: 2
+  part1: "Solution found in average of 0.058273s over 100 benchmarks."
+  part2: "Solution found in average of 5.133086s over 10 benchmarks."
 - day:   22
   name:  "Sand Slabs"
   state: 2
+  part1: "Solution found in average of 0.216326s over 100 benchmarks."
+  part2: "Solution found in average of 24.630654s over 10 benchmarks."
 - day:   23
   name:  "A Long Walk"
   state: 2
+  part1: "Solution found in average of 0.257355s over 100 benchmarks."
+  part2: "Solution found in 56.995922s."
 - day:   24
   name:  "Never Tell Me The Odds"
   state: 2
+  part1: "Solution found in average of 0.043236s over 100 benchmarks."
+  part2: "Solution found in average of 0.228380s over 100 benchmarks."
 - day:   25
   name:  "Snowverload"
   state: 2
+  part1: "Solution found in average of 7.993752s over 10 benchmarks."

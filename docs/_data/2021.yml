@@ -1,75 +1,124 @@
 - day:   1
   name:  "Sonar Sweep"
   state: 2
+  part1: "Solution found in average of 0.000930s over 100 benchmarks."
+  part2: "Solution found in average of 0.001245s over 100 benchmarks."
 - day:   2
   name:  "Dive!"
   state: 2
+  part1: "Solution found in average of 0.000752s over 100 benchmarks."
+  part2: "Solution found in average of 0.000585s over 100 benchmarks."
 - day:   3
   name:  "Binary Diagnostic"
   state: 2
+  part1: "Solution found in average of 0.008792s over 100 benchmarks."
+  part2: "Solution found in average of 0.003483s over 100 benchmarks."
 - day:   4
   name:  "Giant Squid"
   state: 2
+  part1: "Solution found in average of 0.004249s over 100 benchmarks."
+  part2: "Solution found in average of 0.009455s over 100 benchmarks."
 - day:   5
   name:  "Hydrothermal Venture"
   state: 2
+  part1: "Solution found in average of 0.031107s over 100 benchmarks."
+  part2: "Solution found in average of 0.049468s over 100 benchmarks."
 - day:   6
   name:  "Lanternfish"
   state: 2
+  part1: "Solution found in average of 0.364184s over 100 benchmarks."
+  part2: "Solution found in average of 0.001063s over 100 benchmarks."
 - day:   7
   name:  "The Treachery of Whales"
   state: 2
+  part1: "Solution found in average of 0.100605s over 100 benchmarks."
+  part2: "Solution found in average of 0.240067s over 100 benchmarks."
 - day:   8
   name:  "Seven Segment Search"
   state: 2
+  part1: "Solution found in average of 0.000660s over 100 benchmarks."
+  part2: "Solution found in average of 0.005202s over 100 benchmarks."
 - day:   9
   name:  "Smoke Basin"
   state: 2
+  part1: "Solution found in average of 0.013052s over 100 benchmarks."
+  part2: "Solution found in average of 0.026557s over 100 benchmarks."
 - day:   10
   name:  "Syntax Scoring"
   state: 2
+  part1: "Solution found in average of 0.007853s over 100 benchmarks."
+  part2: "Solution found in average of 0.012588s over 100 benchmarks."
 - day:   11
   name:  "Dumbo Octopus"
   state: 2
+  part1: "Solution found in average of 0.003267s over 100 benchmarks."
+  part2: "Solution found in average of 0.013961s over 100 benchmarks."
 - day:   12
   name:  "Passage Pathing"
   state: 2
+  part1: "Solution found in average of 0.016911s over 100 benchmarks."
+  part2: "Solution found in average of 0.574240s over 100 benchmarks."
 - day:   13
   name:  "Transparent Origami"
   state: 2
+  part1: "Solution found in average of 0.001608s over 100 benchmarks."
+  part2: "Solution found in average of 0.002578s over 100 benchmarks."
 - day:   14
   name:  "Extended Polymerization"
   state: 2
+  part1: "Solution found in average of 0.005724s over 100 benchmarks."
+  part2: "Solution found in average of 0.001746s over 100 benchmarks."
 - day:   15
   name:  "Chiton"
   state: 2
+  part1: "Solution found in average of 0.108640s over 100 benchmarks."
+  part2: "Solution found in average of 4.306437s over 10 benchmarks."
 - day:   16
   name:  "Packet Decoder"
   state: 2
+  part1: "Solution found in average of 0.001447s over 100 benchmarks."
+  part2: "Solution found in average of 0.001222s over 100 benchmarks."
 - day:   17
   name:  "Trick Shot"
   state: 2
+  part1: "Solution found in average of 0.094989s over 100 benchmarks."
+  part2: "Solution found in average of 0.144068s over 100 benchmarks."
 - day:   18
   name:  "Snailfish"
   state: 2
+  part1: "Solution found in average of 0.249183s over 100 benchmarks."
+  part2: "Solution found in average of 4.594372s over 10 benchmarks."
 - day:   19
   name:  "Beacon Scanner"
   state: 2
+  part1: "Solution found in 148.432945s."
+  part2: "Solution found in 151.225336s."
 - day:   20
   name:  "Trench Map"
   state: 2
+  part1: "Solution found in average of 0.049634s over 100 benchmarks."
+  part2: "Solution found in average of 2.699214s over 10 benchmarks."
 - day:   21
   name:  "Dirac Dice"
   state: 2
+  part1: "Solution found in average of 0.000708s over 100 benchmarks."
+  part2: "Solution found in average of 0.496543s over 100 benchmarks."
 - day:   22
   name:  "Reactor Reboot"
   state: 2
+  part1: "Solution found in average of 0.407576s over 100 benchmarks."
+  part2: "Solution found in average of 0.076599s over 100 benchmarks."
 - day:   23
   name:  "Amphipod"
   state: 2
+  part1: "Solution found in average of 12.679497s over 10 benchmarks."
+  part2: "Solution found in 42.297120s."
 - day:   24
   name:  "Arithmetic Logic Unit"
   state: 2
+  part1: "Solution found in average of 0.077965s over 100 benchmarks."
+  part2: "Solution found in average of 0.076441s over 100 benchmarks."
 - day:   25
   name:  "Sea Cucumber"
   state: 2
+  part1: "Solution found in average of 4.491369s over 10 benchmarks."

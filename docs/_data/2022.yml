@@ -1,75 +1,124 @@
 - day:   1
   name:  "Calorie Counting"
   state: 2
+  part1: "Solution found in average of 0.000808s over 100 benchmarks."
+  part2: "Solution found in average of 0.000783s over 100 benchmarks."
 - day:   2
   name:  "Rock Paper Scissors"
   state: 2
+  part1: "Solution found in average of 0.002881s over 100 benchmarks."
+  part2: "Solution found in average of 0.002127s over 100 benchmarks."
 - day:   3
   name:  "Rucksack Reorganization"
   state: 2
+  part1: "Solution found in average of 0.000901s over 100 benchmarks."
+  part2: "Solution found in average of 0.000586s over 100 benchmarks."
 - day:   4
   name:  "Camp Cleanup"
   state: 2
+  part1: "Solution found in average of 0.002049s over 100 benchmarks."
+  part2: "Solution found in average of 0.001724s over 100 benchmarks."
 - day:   5
   name:  "Supply Stacks"
   state: 2
+  part1: "Solution found in average of 0.001206s over 100 benchmarks."
+  part2: "Solution found in average of 0.001029s over 100 benchmarks."
 - day:   6
   name:  "Tuning Trouble"
   state: 2
+  part1: "Solution found in average of 0.000935s over 100 benchmarks."
+  part2: "Solution found in average of 0.001559s over 100 benchmarks."
 - day:   7
   name:  "No Space Left On Device"
   state: 2
+  part1: "Solution found in average of 0.001886s over 100 benchmarks."
+  part2: "Solution found in average of 0.002619s over 100 benchmarks."
 - day:   8
   name:  "Treetop Tree House"
   state: 2
+  part1: "Solution found in average of 0.067158s over 100 benchmarks."
+  part2: "Solution found in average of 0.011846s over 100 benchmarks."
 - day:   9
   name:  "Rope Bridge"
   state: 2
+  part1: "Solution found in average of 0.030831s over 100 benchmarks."
+  part2: "Solution found in average of 0.188779s over 100 benchmarks."
 - day:   10
   name:  "Cathode-Ray Tube"
   state: 2
+  part1: "Solution found in average of 0.000470s over 100 benchmarks."
+  part2: "Solution found in average of 0.000438s over 100 benchmarks."
 - day:   11
   name:  "Monkey in the Middle"
   state: 2
+  part1: "Solution found in average of 0.001214s over 100 benchmarks."
+  part2: "Solution found in average of 1.104872s over 10 benchmarks."
 - day:   12
   name:  "Hill Climbing Algorithm"
   state: 2
+  part1: "Solution found in average of 0.022324s over 100 benchmarks."
+  part2: "Solution found in average of 0.021709s over 100 benchmarks."
 - day:   13
   name:  "Distress Signal"
   state: 2
+  part1: "Solution found in average of 0.018178s over 100 benchmarks."
+  part2: "Solution found in average of 0.022013s over 100 benchmarks."
 - day:   14
   name:  "Regolith Reservoir"
   state: 2
+  part1: "Solution found in average of 0.016435s over 100 benchmarks."
+  part2: "Solution found in average of 1.000718s over 100 benchmarks."
 - day:   15
   name:  "Beacon Exclusion Zone"
   state: 2
+  part1: "Solution found in average of 0.000457s over 100 benchmarks."
+  part2: "Solution found in 34.149493s."
 - day:   16
   name:  "Proboscidea Volcanium"
   state: 2
+  part1: "Solution found in average of 3.039260s over 10 benchmarks."
+  part2: "Solution found in average of 0.759925s over 100 benchmarks."
 - day:   17
   name:  "Pyroclastic Flow"
   state: 2
+  part1: "Solution found in average of 0.031270s over 100 benchmarks."
+  part2: "Solution found in average of 0.155114s over 100 benchmarks."
 - day:   18
   name:  "Boiling Boulders"
   state: 2
+  part1: "Solution found in average of 0.005819s over 100 benchmarks."
+  part2: "Solution found in average of 0.070514s over 100 benchmarks."
 - day:   19
   name:  "Not Enough Minerals"
   state: 2
+  part1: "Solution found in average of 0.526320s over 100 benchmarks."
+  part2: "Solution found in average of 20.588364s over 10 benchmarks."
 - day:   20
   name:  "Grove Positioning System"
   state: 2
+  part1: "Solution found in average of 0.128349s over 100 benchmarks."
+  part2: "Solution found in average of 1.288112s over 10 benchmarks."
 - day:   21
   name:  "Monkey Math"
   state: 2
+  part1: "Solution found in average of 0.007636s over 100 benchmarks."
+  part2: "Solution found in average of 0.010978s over 100 benchmarks."
 - day:   22
   name:  "Monkey Map"
   state: 2
+  part1: "Solution found in average of 0.015627s over 100 benchmarks."
+  part2: "Solution found in average of 0.014505s over 100 benchmarks."
 - day:   23
   name:  "Unstable Diffusion"
   state: 2
+  part1: "Solution found in average of 0.139648s over 100 benchmarks."
+  part2: "Solution found in average of 9.534855s over 10 benchmarks."
 - day:   24
   name:  "Blizzard Basin"
   state: 2
+  part1: "Solution found in average of 3.573458s over 10 benchmarks."
+  part2: "Solution found in average of 12.002603s over 10 benchmarks."
 - day:   25
   name:  "Full of Hot Air"
   state: 2
+  part1: "Solution found in average of 0.001008s over 100 benchmarks."

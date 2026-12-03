@@ -1,75 +1,124 @@
 - day:   1
   name:  "Inverse Captcha"
   state: 2
+  part1: "Solution found in average of 0.000681s over 100 benchmarks."
+  part2: "Solution found in average of 0.000481s over 100 benchmarks."
 - day:   2
   name:  "Corruption Checksum"
   state: 2
+  part1: "Solution found in average of 0.000608s over 100 benchmarks."
+  part2: "Solution found in average of 0.000331s over 100 benchmarks."
 - day:   3
   name:  "Spiral Memory"
   state: 2
+  part1: "Solution found in average of 0.000470s over 100 benchmarks."
+  part2: "Solution found in average of 0.000240s over 100 benchmarks."
 - day:   4
   name:  "High-Entropy Passphrases"
   state: 2
+  part1: "Solution found in average of 0.001443s over 100 benchmarks."
+  part2: "Solution found in average of 0.965096s over 100 benchmarks."
 - day:   5
   name:  "A Maze of Twisty Trampolines, All Alike"
   state: 2
+  part1: "Solution found in average of 0.032029s over 100 benchmarks."
+  part2: "Solution found in average of 3.008380s over 10 benchmarks."
 - day:   6
   name:  "Memory Reallocation"
   state: 2
+  part1: "Solution found in average of 0.451745s over 100 benchmarks."
+  part2: "Solution found in average of 0.450101s over 100 benchmarks."
 - day:   7
   name:  "Recursive Circus"
   state: 2
+  part1: "Solution found in average of 0.001593s over 100 benchmarks."
+  part2: "Solution found in average of 0.002547s over 100 benchmarks."
 - day:   8
   name:  "I Heard You Like Registers"
   state: 2
+  part1: "Solution found in average of 0.016537s over 100 benchmarks."
+  part2: "Solution found in average of 0.016880s over 100 benchmarks."
 - day:   9
   name:  "Stream Processing"
   state: 2
+  part1: "Solution found in average of 0.015367s over 100 benchmarks."
+  part2: "Solution found in average of 0.008455s over 100 benchmarks."
 - day:   10
   name:  "Knot Hash"
   state: 2
+  part1: "Solution found in average of 0.006510s over 100 benchmarks."
+  part2: "Solution found in average of 6.510778s over 10 benchmarks."
 - day:   11
   name:  "Hex Ed"
   state: 2
+  part1: "Solution found in average of 0.001586s over 100 benchmarks."
+  part2: "Solution found in average of 0.937201s over 100 benchmarks."
 - day:   12
   name:  "Digital Plumber"
   state: 2
+  part1: "Solution found in average of 0.002701s over 100 benchmarks."
+  part2: "Solution found in average of 0.004308s over 100 benchmarks."
 - day:   13
   name:  "Packet Scanners"
   state: 2
+  part1: "Solution found in average of 0.000319s over 100 benchmarks."
+  part2: "Solution found in average of 25.382363s over 10 benchmarks."
 - day:   14
   name:  "Disk Defragmentation"
   state: 2
+  part1: "Solution found in 72.043265s."
+  part2: "Solution found in 72.897348s."
 - day:   15
   name:  "Dueling Generators"
   state: 2
+  part1: "Solution found in 31.517191s."
+  part2: "Solution found in average of 12.599440s over 10 benchmarks."
 - day:   16
   name:  "Permutation Promenade"
   state: 2
+  part1: "Solution found in average of 0.008939s over 100 benchmarks."
+  part2: "Solution found in average of 0.765394s over 100 benchmarks."
 - day:   17
   name:  "Spinlock"
   state: 2
+  part1: "Solution found in average of 0.000900s over 100 benchmarks."
+  part2: "Solution found in average of 4.277718s over 10 benchmarks."
 - day:   18
   name:  "Duet"
   state: 2
+  part1: "Solution found in average of 0.002235s over 100 benchmarks."
+  part2: "Solution found in average of 0.214428s over 100 benchmarks."
 - day:   19
   name:  "A Series of Tubes"
   state: 2
+  part1: "Solution found in average of 0.000579s over 100 benchmarks."
+  part2: "Solution found in average of 0.000278s over 100 benchmarks."
 - day:   20
   name:  "Particle Swarm"
   state: 2
+  part1: "Solution found in average of 0.001693s over 100 benchmarks."
+  part2: "Solution found in average of 27.371264s over 10 benchmarks."
 - day:   21
   name:  "Fractal Art"
   state: 2
+  part1: "Solution found in average of 0.000579s over 100 benchmarks."
+  part2: "Solution found in average of 1.484962s over 10 benchmarks."
 - day:   22
   name:  "Sporifica Virus"
   state: 2
+  part1: "Solution found in average of 0.004421s over 100 benchmarks."
+  part2: "Solution found in average of 3.861770s over 10 benchmarks."
 - day:   23
   name:  "Coprocessor Conflagration"
   state: 2
+  part1: "Solution found in average of 0.031459s over 100 benchmarks."
+  part2: "Solution found in average of 0.001573s over 100 benchmarks."
 - day:   24
   name:  "Electromagnetic Moat"
   state: 2
+  part1: "Solution found in average of 1.512151s over 10 benchmarks."
+  part2: "Solution found in average of 1.824714s over 10 benchmarks."
 - day:   25
   name:  "The Halting Problem"
   state: 2
+  part1: "Solution found in average of 1.425305s over 10 benchmarks."

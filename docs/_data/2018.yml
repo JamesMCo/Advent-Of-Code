@@ -1,75 +1,124 @@
 - day:   1
   name:  "Chronal Calibration"
   state: 2
+  part1: "Solution found in average of 0.000650s over 100 benchmarks."
+  part2: "Solution found in average of 0.026801s over 100 benchmarks."
 - day:   2
   name:  "Inventory Management System"
   state: 2
+  part1: "Solution found in average of 0.001564s over 100 benchmarks."
+  part2: "Solution found in average of 0.004786s over 100 benchmarks."
 - day:   3
   name:  "No Matter How You Slice It"
   state: 2
+  part1: "Solution found in average of 0.264927s over 100 benchmarks."
+  part2: "Solution found in average of 0.284865s over 100 benchmarks."
 - day:   4
   name:  "Repose Record"
   state: 2
+  part1: "Solution found in average of 0.001505s over 100 benchmarks."
+  part2: "Solution found in average of 0.005661s over 100 benchmarks."
 - day:   5
   name:  "Alchemical Reduction"
   state: 2
+  part1: "Solution found in average of 0.015310s over 100 benchmarks."
+  part2: "Solution found in average of 0.196366s over 100 benchmarks."
 - day:   6
   name:  "Chronal Coordinates"
   state: 2
+  part1: "Solution found in average of 1.682309s over 10 benchmarks."
+  part2: "Solution found in average of 0.436147s over 100 benchmarks."
 - day:   7
   name:  "The Sum of Its Parts"
   state: 2
+  part1: "Solution found in average of 0.000563s over 100 benchmarks."
+  part2: "Solution found in average of 0.003714s over 100 benchmarks."
 - day:   8
   name:  "Memory Maneuver"
   state: 2
+  part1: "Solution found in average of 0.034742s over 100 benchmarks."
+  part2: "Solution found in average of 0.041104s over 100 benchmarks."
 - day:   9
   name:  "Marble Mania"
   state: 2
+  part1: "Solution found in average of 0.010693s over 100 benchmarks."
+  part2: "Solution found in average of 1.164835s over 10 benchmarks."
 - day:   10
   name:  "The Stars Align"
   state: 2
+  part1: "Solution found in average of 1.839463s over 10 benchmarks."
+  part2: "Solution found in average of 1.883748s over 10 benchmarks."
 - day:   11
   name:  "Chronal Charge"
   state: 2
+  part1: "Solution found in average of 0.616569s over 100 benchmarks."
+  part2: "Solution found in average of 3.978058s over 10 benchmarks."
 - day:   12
   name:  "Subterranean Sustainability"
   state: 2
+  part1: "Solution found in average of 0.000961s over 100 benchmarks."
+  part2: "Solution found in average of 0.028114s over 100 benchmarks."
 - day:   13
   name:  "Mine Cart Madness"
   state: 2
+  part1: "Solution found in average of 0.009569s over 100 benchmarks."
+  part2: "Solution found in average of 0.167349s over 100 benchmarks."
 - day:   14
   name:  "Chocolate Charts"
   state: 2
+  part1: "Solution found in average of 0.282517s over 100 benchmarks."
+  part2: "Solution found in average of 11.457529s over 10 benchmarks."
 - day:   15
   name:  "Beverage Bandits"
   state: 2
+  part1: "Solution found in 31.698461s."
+  part2: "Solution found in 548.611723s."
 - day:   16
   name:  "Chronal Classification"
   state: 2
+  part1: "Solution found in average of 0.041170s over 100 benchmarks."
+  part2: "Solution found in average of 0.023666s over 100 benchmarks."
 - day:   17
   name:  "Reservoir Research"
   state: 2
+  part1: "Solution found in 97.296426s."
+  part2: "Solution found in 98.460341s."
 - day:   18
   name:  "Settlers of The North Pole"
   state: 2
+  part1: "Solution found in average of 0.063194s over 100 benchmarks."
+  part2: "Solution found in average of 3.557918s over 10 benchmarks."
 - day:   19
   name:  "Go With The Flow"
   state: 2
+  part1: "Solution found in average of 4.135618s over 10 benchmarks."
+  part2: "Solution found in average of 0.510629s over 100 benchmarks."
 - day:   20
   name:  "A Regular Map"
   state: 2
+  part1: "Solution found in 50.683946s."
+  part2: "Solution found in 51.606446s."
 - day:   21
   name:  "Chronal Conversion"
   state: 2
+  part1: "Solution found in average of 0.001632s over 100 benchmarks."
+  part2: "Solution found in average of 23.302085s over 10 benchmarks."
 - day:   22
   name:  "Mode Maze"
   state: 2
+  part1: "Solution found in average of 0.032547s over 100 benchmarks."
+  part2: "Solution found in average of 3.785169s over 10 benchmarks."
 - day:   23
   name:  "Experimental Emergency Teleportation"
   state: 2
+  part1: "Solution found in average of 0.002772s over 100 benchmarks."
+  part2: "Solution found in average of 36.927533s over 10 benchmarks."
 - day:   24
   name:  "Immune System Simulator 20XX"
   state: 2
+  part1: "Solution found in average of 0.027860s over 100 benchmarks."
+  part2: "Solution found in average of 2.317780s over 10 benchmarks."
 - day:   25
   name:  "Four-Dimensional Adventure"
   state: 2
+  part1: "Solution found in average of 0.787530s over 100 benchmarks."

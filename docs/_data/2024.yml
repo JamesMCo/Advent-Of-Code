@@ -1,75 +1,124 @@
 - day:   1
   name:  "Historian Hysteria"
   state: 2
+  part1: "Solution found in average of 0.001507s over 100 benchmarks."
+  part2: "Solution found in average of 0.001696s over 100 benchmarks."
 - day:   2
   name:  "Red-Nosed Reports"
   state: 2
+  part1: "Solution found in average of 0.002281s over 100 benchmarks."
+  part2: "Solution found in average of 0.009110s over 100 benchmarks."
 - day:   3
   name:  "Mull It Over"
   state: 2
+  part1: "Solution found in average of 0.000621s over 100 benchmarks."
+  part2: "Solution found in average of 0.001260s over 100 benchmarks."
 - day:   4
   name:  "Ceres Search"
   state: 2
+  part1: "Solution found in average of 0.047090s over 100 benchmarks."
+  part2: "Solution found in average of 0.010890s over 100 benchmarks."
 - day:   5
   name:  "Print Queue"
   state: 2
+  part1: "Solution found in average of 0.002616s over 100 benchmarks."
+  part2: "Solution found in average of 0.048454s over 100 benchmarks."
 - day:   6
   name:  "Guard Gallivant"
   state: 2
+  part1: "Solution found in average of 0.011861s over 100 benchmarks."
+  part2: "Solution found in average of 6.798918s over 10 benchmarks."
 - day:   7
   name:  "Bridge Repair"
   state: 2
+  part1: "Solution found in average of 0.061234s over 100 benchmarks."
+  part2: "Solution found in average of 2.356742s over 10 benchmarks."
 - day:   8
   name:  "Resonant Collinearity"
   state: 2
+  part1: "Solution found in average of 0.001936s over 100 benchmarks."
+  part2: "Solution found in average of 0.002601s over 100 benchmarks."
 - day:   9
   name:  "Disk Fragmenter"
   state: 2
+  part1: "Solution found in average of 0.015660s over 100 benchmarks."
+  part2: "Solution found in average of 4.954948s over 10 benchmarks."
 - day:   10
   name:  "Hoof It"
   state: 2
+  part1: "Solution found in average of 0.005326s over 100 benchmarks."
+  part2: "Solution found in average of 0.004300s over 100 benchmarks."
 - day:   11
   name:  "Plutonian Pebbles"
   state: 2
+  part1: "Solution found in average of 0.003651s over 100 benchmarks."
+  part2: "Solution found in average of 0.122961s over 100 benchmarks."
 - day:   12
   name:  "Garden Groups"
   state: 2
+  part1: "Solution found in average of 0.070304s over 100 benchmarks."
+  part2: "Solution found in average of 0.106785s over 100 benchmarks."
 - day:   13
   name:  "Claw Contraption"
   state: 2
+  part1: "Solution found in average of 1.553030s over 10 benchmarks."
+  part2: "Solution found in average of 0.498642s over 100 benchmarks."
 - day:   14
   name:  "Restroom Redoubt"
   state: 2
+  part1: "Solution found in average of 0.001646s over 100 benchmarks."
+  part2: "Solution found in average of 1.758953s over 10 benchmarks."
 - day:   15
   name:  "Warehouse Woes"
   state: 2
+  part1: "Solution found in average of 0.023218s over 100 benchmarks."
+  part2: "Solution found in average of 0.039771s over 100 benchmarks."
 - day:   16
   name:  "Reindeer Maze"
   state: 2
+  part1: "Solution found in average of 0.455716s over 100 benchmarks."
+  part2: "Solution found in average of 1.182466s over 10 benchmarks."
 - day:   17
   name:  "Chronospatial Computer"
   state: 2
+  part1: "Solution found in average of 0.000728s over 100 benchmarks."
+  part2: "Solution found in average of 0.000643s over 100 benchmarks."
 - day:   18
   name:  "RAM Run"
   state: 2
+  part1: "Solution found in average of 0.020283s over 100 benchmarks."
+  part2: "Solution found in average of 0.013912s over 100 benchmarks."
 - day:   19
   name:  "Linen Layout"
   state: 2
+  part1: "Solution found in average of 0.029415s over 100 benchmarks."
+  part2: "Solution found in average of 0.101365s over 100 benchmarks."
 - day:   20
   name:  "Race Condition"
   state: 2
+  part1: "Solution found in average of 5.304909s over 10 benchmarks."
+  part2: "Solution found in average of 10.645003s over 10 benchmarks."
 - day:   21
   name:  "Keypad Conundrum"
   state: 2
+  part1: "Solution found in average of 0.011917s over 100 benchmarks."
+  part2: "Solution found in average of 0.013422s over 100 benchmarks."
 - day:   22
   name:  "Monkey Market"
   state: 2
+  part1: "Solution found in average of 1.175729s over 10 benchmarks."
+  part2: "Solution found in average of 6.780219s over 10 benchmarks."
 - day:   23
   name:  "LAN Party"
   state: 2
+  part1: "Solution found in average of 0.074201s over 100 benchmarks."
+  part2: "Solution found in average of 8.426071s over 10 benchmarks."
 - day:   24
   name:  "Crossed Wires"
   state: 2
+  part1: "Solution found in average of 0.000918s over 100 benchmarks."
+  part2: "Solution found in average of 0.001944s over 100 benchmarks."
 - day:   25
   name:  "Code Chronicle"
   state: 2
+  part1: "Solution found in average of 0.035514s over 100 benchmarks."

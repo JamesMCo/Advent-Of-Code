@@ -1,51 +1,79 @@
 - day:   1
   name:  "No Time for a Taxicab"
   state: 2
+  part1: "Solution found in average of 0.000500s over 100 benchmarks."
+  part2: "Solution found in average of 0.004788s over 100 benchmarks."
 - day:   2
   name:  "Bathroom Security"
   state: 2
+  part1: "Solution found in average of 0.005718s over 100 benchmarks."
+  part2: "Solution found in average of 0.010058s over 100 benchmarks."
 - day:   3
   name:  "Squares With Three Sides"
   state: 2
+  part1: "Solution found in average of 0.002326s over 100 benchmarks."
+  part2: "Solution found in average of 0.004092s over 100 benchmarks."
 - day:   4
   name:  "Security Through Obscurity"
   state: 2
+  part1: "Solution found in average of 0.009150s over 100 benchmarks."
+  part2: "Solution found in average of 0.018303s over 100 benchmarks."
 - day:   5
   name:  "How About a Nice Game of Chess?"
   state: 2
+  part1: "Solution found in average of 7.481744s over 10 benchmarks."
+  part2: "Solution found in 36.178072s."
 - day:   6
   name:  "Signals and Noise"
   state: 2
+  part1: "Solution found in average of 0.000964s over 100 benchmarks."
+  part2: "Solution found in average of 0.000545s over 100 benchmarks."
 - day:   7
   name:  "Internet Protocol Version 7"
   state: 2
+  part1: "Solution found in average of 0.045013s over 100 benchmarks."
+  part2: "Solution found in average of 0.035957s over 100 benchmarks."
 - day:   8
   name:  "Two-Factor Authentication"
   state: 2
+  part1: "Solution found in average of 0.000871s over 100 benchmarks."
+  part2: "Solution found in average of 0.000882s over 100 benchmarks."
 - day:   9
   name:  "Explosives in Cyberspace"
   state: 2
+  part1: "Solution found in average of 0.002754s over 100 benchmarks."
+  part2: "Solution found in average of 0.094169s over 100 benchmarks."
 - day:   10
   name:  "Balance Bots"
   state: 2
+  part1: "Solution found in average of 0.022380s over 100 benchmarks."
+  part2: "Solution found in average of 0.021947s over 100 benchmarks."
 - day:   11
   name:  "Radioisotope Thermoelectric Generators"
   state: 0
 - day:   12
   name:  "Leonardo's Monorail"
   state: 2
+  part1: "Solution found in average of 0.597969s over 100 benchmarks."
+  part2: "Solution found in average of 17.477023s over 10 benchmarks."
 - day:   13
   name:  "A Maze of Twisty Little Cubicles"
   state: 2
+  part1: "Solution found in average of 0.026833s over 100 benchmarks."
+  part2: "Solution found in average of 0.161147s over 100 benchmarks."
 - day:   14
   name:  "One-Time Pad"
   state: 2
+  part1: "Solution found in average of 0.838811s over 100 benchmarks."
+  part2: "Solution found in 47.149165s."
 - day:   15
   name:  "Timing is Everything"
   state: 0
 - day:   16
   name:  "Dragon Checksum"
   state: 2
+  part1: "Solution found in average of 0.000331s over 100 benchmarks."
+  part2: "Solution found in average of 20.358438s over 10 benchmarks."
 - day:   17
   name:  "Two Steps Forward"
   state: 0
@@ -73,6 +101,7 @@
 - day:   25
   name:  "Clock Signal"
   state: 2
+  part1: "Solution found in average of 7.810563s over 10 benchmarks."
 - day:   "Bonus"
   name:  "Bonus"
   state: 2

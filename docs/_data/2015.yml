@@ -1,63 +1,102 @@
 - day:   1
   name:  "Not Quite Lisp"
   state: 2
+  part1: "Solution found in average of 0.000707s over 100 benchmarks."
+  part2: "Solution found in average of 0.000355s over 100 benchmarks."
 - day:   2
   name:  "I Was Told There Would Be No Math"
   state: 2
+  part1: "Solution found in average of 0.001278s over 100 benchmarks."
+  part2: "Solution found in average of 0.001382s over 100 benchmarks."
 - day:   3
   name:  "Perfectly Spherical Houses in a Vacuum"
   state: 2
+  part1: "Solution found in average of 0.003182s over 100 benchmarks."
+  part2: "Solution found in average of 0.003734s over 100 benchmarks."
 - day:   4
   name:  "The Ideal Stocking Stuffer"
   state: 2
+  part1: "Solution found in average of 0.159283s over 100 benchmarks."
+  part2: "Solution found in average of 5.481692s over 10 benchmarks."
 - day:   5
   name:  "Doesn't He Have Intern-Elves For This?"
   state: 2
+  part1: "Solution found in average of 0.005465s over 100 benchmarks."
+  part2: "Solution found in average of 0.003228s over 100 benchmarks."
 - day:   6
   name:  "Probably a Fire Hazard"
   state: 2
+  part1: "Solution found in average of 3.840414s over 10 benchmarks."
+  part2: "Solution found in average of 3.980945s over 10 benchmarks."
 - day:   7
   name:  "Some Assembly Required"
   state: 2
+  part1: "Solution found in average of 0.016812s over 100 benchmarks."
+  part2: "Solution found in average of 0.031921s over 100 benchmarks."
 - day:   8
   name:  "Matchsticks"
   state: 2
+  part1: "Solution found in average of 0.003194s over 100 benchmarks."
+  part2: "Solution found in average of 0.000445s over 100 benchmarks."
 - day:   9
   name:  "All in a Single Night"
   state: 2
+  part1: "Solution found in average of 0.220707s over 100 benchmarks."
+  part2: "Solution found in average of 0.218004s over 100 benchmarks."
 - day:   10
   name:  "Elves Look, Elves Say"
   state: 2
+  part1: "Solution found in average of 0.304362s over 100 benchmarks."
+  part2: "Solution found in average of 4.597141s over 10 benchmarks."
 - day:   11
   name:  "Corporate Policy"
   state: 2
+  part1: "Solution found in average of 0.133413s over 100 benchmarks."
+  part2: "Solution found in average of 5.983041s over 10 benchmarks."
 - day:   12
   name:  "JSAbacusFramework.io"
   state: 2
+  part1: "Solution found in average of 0.004920s over 100 benchmarks."
+  part2: "Solution found in average of 0.001407s over 100 benchmarks."
 - day:   13
   name:  "Knights of the Dinner Table"
   state: 2
+  part1: "Solution found in average of 0.123514s over 100 benchmarks."
+  part2: "Solution found in average of 1.225687s over 10 benchmarks."
 - day:   14
   name:  "Reindeer Olympics"
   state: 2
+  part1: "Solution found in average of 0.000332s over 100 benchmarks."
+  part2: "Solution found in average of 0.007992s over 100 benchmarks."
 - day:   15
   name:  "Science for Hungry People"
   state: 2
+  part1: "Solution found in average of 23.279871s over 10 benchmarks."
+  part2: "Solution found in average of 22.242467s over 10 benchmarks."
 - day:   16
   name:  "Aunt Sue"
   state: 2
+  part1: "Solution found in average of 0.002867s over 100 benchmarks."
+  part2: "Solution found in average of 0.002648s over 100 benchmarks."
 - day:   17
   name:  "No Such Thing as Too Much"
   state: 2
+  part1: "Solution found in average of 0.170306s over 100 benchmarks."
+  part2: "Solution found in average of 0.168820s over 100 benchmarks."
 - day:   18
   name:  "Like a GIF For Your Yard"
   state: 2
+  part1: "Solution found in average of 1.000004s over 100 benchmarks."
+  part2: "Solution found in average of 1.196800s over 10 benchmarks."
 - day:   19
   name:  "Medicine for Rudolph"
   state: 1
+  part1: "Solution found in average of 0.003771s over 100 benchmarks."
 - day:   20
   name:  "Infinite Elves and Infinite Houses"
   state: 2
+  part1: "Solution found in average of 20.366586s over 10 benchmarks."
+  part2: "Solution found in average of 21.329803s over 10 benchmarks."
 - day:   21
   name:  "RPG Simulator 20XX"
   state: 0
@@ -73,3 +112,4 @@
 - day:   25
   name:  "Let It Snow"
   state: 2
+  part1: "Solution found in average of 1.471909s over 10 benchmarks."

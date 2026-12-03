@@ -1,75 +1,124 @@
 - day:   1
   name:  "Report Repair"
   state: 2
+  part1: "Solution found in average of 0.000503s over 100 benchmarks."
+  part2: "Solution found in average of 0.000306s over 100 benchmarks."
 - day:   2
   name:  "Password Philosophy"
   state: 2
+  part1: "Solution found in average of 0.002377s over 100 benchmarks."
+  part2: "Solution found in average of 0.001996s over 100 benchmarks."
 - day:   3
   name:  "Toboggan Trajectory"
   state: 2
+  part1: "Solution found in average of 0.000357s over 100 benchmarks."
+  part2: "Solution found in average of 0.000417s over 100 benchmarks."
 - day:   4
   name:  "Passport Processing"
   state: 2
+  part1: "Solution found in average of 0.002116s over 100 benchmarks."
+  part2: "Solution found in average of 0.003001s over 100 benchmarks."
 - day:   5
   name:  "Binary Boarding"
   state: 2
+  part1: "Solution found in average of 0.000897s over 100 benchmarks."
+  part2: "Solution found in average of 0.000766s over 100 benchmarks."
 - day:   6
   name:  "Custom Customs"
   state: 2
+  part1: "Solution found in average of 0.002402s over 100 benchmarks."
+  part2: "Solution found in average of 0.001945s over 100 benchmarks."
 - day:   7
   name:  "Handy Haversacks"
   state: 2
+  part1: "Solution found in average of 0.005663s over 100 benchmarks."
+  part2: "Solution found in average of 0.004716s over 100 benchmarks."
 - day:   8
   name:  "Handheld Halting"
   state: 2
+  part1: "Solution found in average of 0.000775s over 100 benchmarks."
+  part2: "Solution found in average of 0.003921s over 100 benchmarks."
 - day:   9
   name:  "Encoding Error"
   state: 2
+  part1: "Solution found in average of 0.003146s over 100 benchmarks."
+  part2: "Solution found in average of 0.011041s over 100 benchmarks."
 - day:   10
   name:  "Adapter Array"
   state: 2
+  part1: "Solution found in average of 0.000496s over 100 benchmarks."
+  part2: "Solution found in average of 0.001001s over 100 benchmarks."
 - day:   11
   name:  "Seating System"
   state: 2
+  part1: "Solution found in average of 1.375329s over 10 benchmarks."
+  part2: "Solution found in average of 1.316951s over 10 benchmarks."
 - day:   12
   name:  "Rain Risk"
   state: 2
+  part1: "Solution found in average of 0.000510s over 100 benchmarks."
+  part2: "Solution found in average of 0.000428s over 100 benchmarks."
 - day:   13
   name:  "Shuttle Search"
   state: 2
+  part1: "Solution found in average of 0.000263s over 100 benchmarks."
+  part2: "Solution found in average of 0.000276s over 100 benchmarks."
 - day:   14
   name:  "Docking Data"
   state: 2
+  part1: "Solution found in average of 0.003031s over 100 benchmarks."
+  part2: "Solution found in average of 0.092705s over 100 benchmarks."
 - day:   15
   name:  "Rambunctious Recitation"
   state: 2
+  part1: "Solution found in average of 0.000752s over 100 benchmarks."
+  part2: "Solution found in average of 17.533828s over 10 benchmarks."
 - day:   16
   name:  "Ticket Translation"
   state: 2
+  part1: "Solution found in average of 0.003161s over 100 benchmarks."
+  part2: "Solution found in average of 0.047980s over 100 benchmarks."
 - day:   17
   name:  "Conway Cubes"
   state: 2
+  part1: "Solution found in average of 0.092730s over 100 benchmarks."
+  part2: "Solution found in average of 3.353352s over 10 benchmarks."
 - day:   18
   name:  "Operation Order"
   state: 2
+  part1: "Solution found in average of 0.006120s over 100 benchmarks."
+  part2: "Solution found in average of 0.007682s over 100 benchmarks."
 - day:   19
   name:  "Monster Messages"
   state: 2
+  part1: "Solution found in average of 0.011486s over 100 benchmarks."
+  part2: "Solution found in average of 0.029067s over 100 benchmarks."
 - day:   20
   name:  "Jurassic Jigsaw"
   state: 2
+  part1: "Solution found in 279.898939s."
+  part2: "Solution found in 283.028556s."
 - day:   21
   name:  "Allergen Assessment"
   state: 2
+  part1: "Solution found in average of 0.005929s over 100 benchmarks."
+  part2: "Solution found in average of 0.000863s over 100 benchmarks."
 - day:   22
   name:  "Crab Combat"
   state: 2
+  part1: "Solution found in average of 0.000391s over 100 benchmarks."
+  part2: "Solution found in average of 5.110686s over 10 benchmarks."
 - day:   23
   name:  "Crab Cups"
   state: 2
+  part1: "Solution found in average of 0.000449s over 100 benchmarks."
+  part2: "Solution found in average of 11.373092s over 10 benchmarks."
 - day:   24
   name:  "Lobby Layout"
   state: 2
+  part1: "Solution found in average of 0.002460s over 100 benchmarks."
+  part2: "Solution found in average of 5.317505s over 10 benchmarks."
 - day:   25
   name:  "Combo Breaker"
   state: 2
+  part1: "Solution found in average of 1.097797s over 10 benchmarks."

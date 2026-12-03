@@ -8,6 +8,7 @@
     {%- assign daytext = "Bonus" -%}
     {%- assign puzzlename = "" -%}
     {%- assign lastofyear = false -%}
+    {%- assign runtimepreamble = "" -%}
     {%- assign runtimep1 = "" -%}
     {%- assign runtimep2 = "" -%}
 {%- else -%}
@@ -26,9 +27,14 @@
     {%- else -%}
         {%- assign lastofyear = false -%}
     {%- endif -%}
-    {%- if site.data.runtimes -%}
+    {%- if puzzledata.part1 or puzzledata.part2 -%}
+        {%- assign runtimepreamble = "Runtimes recorded on my home PC:" -%}
+        {%- assign runtimep1 = puzzledata.part1 -%}
+        {%- assign runtimep2 = puzzledata.part2 -%}
+    {%- elsif site.data.runtimes -%}
         {%- if site.data.runtimes.year == year -%}
             {%- assign runtimedata = site.data.runtimes.runtimes | find: "day", daydir -%}
+            {%- assign runtimepreamble = "Runtimes recorded on GitHub Actions:" -%}
             {%- assign runtimep1 = runtimedata.part1 -%}
             {%- assign runtimep2 = runtimedata.part2 -%}
         {%- endif -%}
@@ -67,7 +73,7 @@
                             "components": [
                                 {
                                     "type": 10,
-                                    "content": "# James C. - Advent of Code\n-# _My solutions to the Advent of Code programming challenges_\n\n**{{ year }} - {{ daytext }}{{ cake }}{{ puzzlename }}**\n{% if daydir == "Bonus" or lastofyear == true %}🌟 Solved{% elsif puzzledata.state == 2 %}🌟 Both parts solved{% else %}⭐ First part solved{% endif %} in Python{% if runtimep1 %}\n-# {% if lastofyear == true %}🌟{% else %}⭐{% endif %} Part 1: `{{ runtimep1 }}`{% endif %}{% if runtimep2 %}\n-# 🌟 Part 2: `{{ runtimep2 }}`{% endif %}"
+                                    "content": "# James C. - Advent of Code\n-# _My solutions to the Advent of Code programming challenges_\n\n**{{ year }} - {{ daytext }}{{ cake }}{{ puzzlename }}**\n{% if daydir == "Bonus" or lastofyear == true %}🌟 Solved{% elsif puzzledata.state == 2 %}🌟 Both parts solved{% else %}⭐ First part solved{% endif %} in Python{% if runtimepreamble %}\n-# {{ runtimepreamble }}{% endif %}{% if runtimep1 %}\n-# {% if lastofyear == true %}🌟{% else %}⭐{% endif %} Part 1: `{{ runtimep1 }}`{% endif %}{% if runtimep2 %}\n-# 🌟 Part 2: `{{ runtimep2 }}`{% endif %}"
                                 }
                             ],
                             "accessory": {

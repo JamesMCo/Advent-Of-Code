@@ -1,75 +1,113 @@
 - day:   1
   name:  "The Tyranny of the Rocket Equation"
   state: 2
+  part1: "Solution found in average of 0.000437s over 100 benchmarks."
+  part2: "Solution found in average of 0.000405s over 100 benchmarks."
 - day:   2
   name:  "1202 Program Alarm"
   state: 2
+  part1: "Solution found in average of 0.000739s over 100 benchmarks."
+  part2: "Solution found in average of 2.097664s over 10 benchmarks."
 - day:   3
   name:  "Crossed Wires"
   state: 2
+  part1: "Solution found in average of 0.128789s over 100 benchmarks."
+  part2: "Solution found in average of 0.242354s over 100 benchmarks."
 - day:   4
   name:  "Secure Container"
   state: 2
+  part1: "Solution found in average of 0.323539s over 100 benchmarks."
+  part2: "Solution found in average of 0.326682s over 100 benchmarks."
 - day:   5
   name:  "Sunny with a Chance of Asteroids"
   state: 2
+  part1: "Solution found in average of 0.000944s over 100 benchmarks."
+  part2: "Solution found in average of 0.001044s over 100 benchmarks."
 - day:   6
   name:  "Universal Orbit Map"
   state: 2
+  part1: "Solution found in average of 0.021663s over 100 benchmarks."
+  part2: "Solution found in average of 0.002760s over 100 benchmarks."
 - day:   7
   name:  "Amplification Circuit"
   state: 2
+  part1: "Solution found in average of 0.050054s over 100 benchmarks."
+  part2: "Solution found in average of 0.309819s over 100 benchmarks."
 - day:   8
   name:  "Space Image Format"
   state: 2
+  part1: "Solution found in average of 0.000767s over 100 benchmarks."
+  part2: "Solution found in average of 0.000818s over 100 benchmarks."
 - day:   9
   name:  "Sensor Boost"
   state: 2
+  part1: "Solution found in average of 0.001868s over 100 benchmarks."
+  part2: "Solution found in average of 2.242539s over 10 benchmarks."
 - day:   10
   name:  "Monitoring Station"
   state: 2
+  part1: "Solution found in average of 0.187324s over 100 benchmarks."
+  part2: "Solution found in average of 0.214458s over 100 benchmarks."
 - day:   11
   name:  "Space Police"
   state: 2
+  part1: "Solution found in average of 0.675943s over 100 benchmarks."
+  part2: "Solution found in average of 0.053219s over 100 benchmarks."
 - day:   12
   name:  "The N-Body Problem"
   state: 2
+  part1: "Solution found in average of 0.003658s over 100 benchmarks."
+  part2: "Solution found in average of 1.268585s over 10 benchmarks."
 - day:   13
   name:  "Care Package"
   state: 2
+  part1: "Solution found in average of 0.116806s over 100 benchmarks."
+  part2: "Solution found in average of 9.872534s over 10 benchmarks."
 - day:   14
   name:  "Space Stoichiometry"
   state: 1
+  part1: "Solution found in average of 0.001953s over 100 benchmarks."
 - day:   15
   name:  "Oxygen System"
   state: 2
+  part1: "Solution found in average of 1.159946s over 10 benchmarks."
+  part2: "Solution found in average of 1.160517s over 10 benchmarks."
 - day:   16
   name:  "Flawed Frequency Transmission"
   state: 0
 - day:   17
   name:  "Set and Forget"
   state: 2
+  part1: "Solution found in average of 0.426391s over 100 benchmarks."
+  part2: "Solution found in average of 0.911766s over 100 benchmarks."
 - day:   18
   name:  "Many-Worlds Interpretation"
   state: 0
 - day:   19
   name:  "Tractor Beam"
   state: 2
+  part1: "Solution found in average of 5.422278s over 10 benchmarks."
+  part2: "Solution found in average of 22.282715s over 10 benchmarks."
 - day:   20
   name:  "Donut Maze"
   state: 0
 - day:   21
   name:  "Springdroid Adventure"
   state: 2
+  part1: "Solution found in average of 0.184929s over 100 benchmarks."
+  part2: "Solution found in average of 5.461519s over 10 benchmarks."
 - day:   22
   name:  "Slam Shuffle"
   state: 0
 - day:   23
   name:  "Category Six"
   state: 2
+  part1: "Solution found in average of 0.975423s over 100 benchmarks."
+  part2: "Solution found in 51.185303s."
 - day:   24
   name:  "Planet of Discord"
   state: 0
 - day:   25
   name:  "Cryostasis"
   state: 2
+  part1: "Solution found in 37.003339s."
