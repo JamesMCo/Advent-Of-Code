@@ -1,59 +1,59 @@
 - day:   1
   name:  "Secret Entrance"
   state: 2
-  part1: Solution found in average of 0.001646s over 100 benchmarks.
-  part2: Solution found in average of 0.002402s over 100 benchmarks.
+  part1: "Solution found in average of 0.001646s over 100 benchmarks."
+  part2: "Solution found in average of 0.002402s over 100 benchmarks."
 - day:   2
   name:  "Gift Shop"
   state: 2
-  part1: Solution found in average of 0.179351s over 100 benchmarks.
-  part2: Solution found in average of 0.224804s over 100 benchmarks.
+  part1: "Solution found in average of 0.179351s over 100 benchmarks."
+  part2: "Solution found in average of 0.224804s over 100 benchmarks."
 - day:   3
   name:  "Lobby"
   state: 2
-  part1: Solution found in average of 0.004419s over 100 benchmarks.
-  part2: Solution found in average of 1.475279s over 10 benchmarks.
+  part1: "Solution found in average of 0.004419s over 100 benchmarks."
+  part2: "Solution found in average of 1.475279s over 10 benchmarks."
 - day:   4
   name:  "Printing Department"
   state: 2
-  part1: Solution found in average of 0.061343s over 100 benchmarks.
-  part2: Solution found in average of 1.490974s over 10 benchmarks.
+  part1: "Solution found in average of 0.061343s over 100 benchmarks."
+  part2: "Solution found in average of 1.490974s over 10 benchmarks."
 - day:   5
   name:  "Cafeteria"
   state: 2
-  part1: Solution found in average of 0.010611s over 100 benchmarks.
-  part2: Solution found in average of 0.000472s over 100 benchmarks.
+  part1: "Solution found in average of 0.010611s over 100 benchmarks."
+  part2: "Solution found in average of 0.000472s over 100 benchmarks."
 - day:   6
   name:  "Trash Compactor"
   state: 2
-  part1: Solution found in average of 0.001150s over 100 benchmarks.
-  part2: Solution found in average of 0.005051s over 100 benchmarks.
+  part1: "Solution found in average of 0.001150s over 100 benchmarks."
+  part2: "Solution found in average of 0.005051s over 100 benchmarks."
 - day:   7
   name:  "Laboratories"
   state: 2
-  part1: Solution found in average of 0.001345s over 100 benchmarks.
-  part2: Solution found in average of 0.001965s over 100 benchmarks.
+  part1: "Solution found in average of 0.001345s over 100 benchmarks."
+  part2: "Solution found in average of 0.001965s over 100 benchmarks."
 - day:   8
   name:  "Playground"
   state: 2
-  part1: Solution found in average of 0.313592s over 100 benchmarks.
-  part2: Solution found in average of 26.956452s over 10 benchmarks.
+  part1: "Solution found in average of 0.313592s over 100 benchmarks."
+  part2: "Solution found in average of 26.956452s over 10 benchmarks."
 - day:   9
   name:  "Movie Theater"
   state: 2
-  part1: Solution found in average of 0.071654s over 100 benchmarks.
-  part2: Solution found in average of 24.150391s over 10 benchmarks.
+  part1: "Solution found in average of 0.071654s over 100 benchmarks."
+  part2: "Solution found in average of 24.150391s over 10 benchmarks."
 - day:   10
   name:  "Factory"
   state: 2
-  part1: Solution found in average of 0.600980s over 100 benchmarks.
-  part2: Solution found in average of 0.971852s over 100 benchmarks.
+  part1: "Solution found in average of 0.600980s over 100 benchmarks."
+  part2: "Solution found in average of 0.971852s over 100 benchmarks."
 - day:   11
   name:  "Reactor"
   state: 2
-  part1: Solution found in average of 0.001056s over 100 benchmarks.
-  part2: Solution found in average of 0.004723s over 100 benchmarks.
+  part1: "Solution found in average of 0.001056s over 100 benchmarks."
+  part2: "Solution found in average of 0.004723s over 100 benchmarks."
 - day:   12
   name:  "Christmas Tree Farm"
   state: 2
-  part1: Solution found in 64.354764s.
+  part1: "Solution found in 64.354764s."
