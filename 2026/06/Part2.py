@@ -79,9 +79,6 @@ def solve(puzzle_input: list[str], fixed_coordinates: tuple[tuple[int, int], ...
 
     raise RuntimeError(f"Unable to find coordinates of light \"{target_light}\".")
 
-# wrong: 29,39
-# wrong: 33,43
-
 def main() -> tuple[str, str]:
     puzzle_input = util.read.as_lines()
 
