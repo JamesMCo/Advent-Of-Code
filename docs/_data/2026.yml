@@ -17,8 +17,8 @@
   name:  "Obscured Airfield"
   state: 2
 - day:   7
-  name:  ""
-  state: 0
+  name:  "Lava Flows"
+  state: 2
 - day:   8
   name:  ""
   state: 0
