@@ -15,7 +15,7 @@ jobs:
           python-version: "3.15"
           cache: "pip"
       - name: 💎 Set Up Ruby
-        uses: actions/setup-ruby@v1
+        uses: ruby/setup-ruby@v1
         with:
           ruby-version: "4.0"
       - name: ⏬ Install Required Packages
@@ -44,7 +44,7 @@ jobs:
           jekyll build
           cd ..
       - name: ⏫ Upload Artefact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: docs/_site
   deploy:
@@ -59,4 +59,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: ⏫ Deploy to GitHub Pages
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
