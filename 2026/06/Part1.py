@@ -24,9 +24,9 @@ def solve(puzzle_input: list[str]) -> str:
     # - The middle of the grid has equal distance to all corners
 
     corners: list[str] = [l for l in graph if len(graph[l]) == 2]
-    for light in [l for l in graph if len(graph[l]) == 4]:
-        distances: dict[str, int] = nx.single_source_shortest_path_length(graph, source=light)
-        if len({distances[corner] for corner in corners}) == 1:
+    distances: dict[str, dict[str, int]] = {corner: nx.single_target_shortest_path_length(graph, corner) for corner in corners}
+    for light in graph:
+        if len(graph[light]) == 4 and all(distances[corners[0]][light] == distances[corners[i]][light] for i in range(1, 4)):
             return light
     raise RuntimeError("Unable to find middle of grid.")
 
