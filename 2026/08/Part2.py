@@ -36,21 +36,25 @@ def solve(puzzle_input: list[str]) -> str:
     #
     # Origin:
     # The substring from which that step was copied starts at step - 1, and has the same length as the destination (step)
-    steps: list[tuple[int, int, int, int]] = [(0, len(seed), 0, len(seed))]
-    def generate_steps():
+    steps: list[tuple[int, int, int, int]] = []
+    def get_step_containing(i: int) -> tuple[int, int, int, int]:
+        for cached in steps:
+            if cached[2] <= i < cached[3]:
+                return cached
+
         step = 1
         while True:
-            origin_range_start: int      = step - 1
-            origin_range_end: int        = origin_range_start + step
             destination_range_start: int = len(seed) + int((step-1) * step * 0.5)
             destination_range_end: int   = destination_range_start + step
 
-            steps.append((origin_range_start, origin_range_end, destination_range_start, destination_range_end))
-            if destination_range_end >= start + length:
-                break
+            if destination_range_start <= i < destination_range_end:
+                origin_range_start: int = step - 1
+                origin_range_end: int   = origin_range_start + step
+
+                steps.append((origin_range_start, origin_range_end, destination_range_start, destination_range_end))
+                return steps[-1]
             else:
                 step += 1
-    generate_steps()
 
     @cache
     def find_char(i: int) -> str:
@@ -60,16 +64,10 @@ def solve(puzzle_input: list[str]) -> str:
             return seed[i]
 
         # Find the destination range that contains i
-        for origin_range_start, origin_range_end, destination_range_start, destination_range_end in steps:
-            if destination_range_start <= i < destination_range_end:
-#                 print(f"  {destination_range_start} <= {i} < {destination_range_end}")
-
-                # Find the index within the origin range corresponding to i
-                origin_i: int = origin_range_end - 1 - (i - destination_range_start)
-#                 print(f"  origin i = {origin_i}")
-
-                # Recurse to find the character at origin_i
-                return find_char(origin_i)
+        origin_range_start, origin_range_end, destination_range_start, destination_range_end = get_step_containing(i)
+        origin_i: int = origin_range_end - 1 - (i - destination_range_start)
+        # Recurse to find the character at origin_i
+        return find_char(origin_i)
 
     return "".join(map(find_char, range(start - 1, start - 1 + length)))
 
@@ -85,4 +83,4 @@ class AOC_Tests(unittest.TestCase):
                                        "Password length: 8"]), "edebcaac")
 
 if __name__ == "__main__":
-    run(main, skip_repeated_runs_on_ci=True)
+    run(main)
