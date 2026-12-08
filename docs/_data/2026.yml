@@ -21,7 +21,7 @@
   state: 2
 - day:   8
   name:  "Word Pass"
-  state: 1
+  state: 2
 - day:   9
   name:  ""
   state: 0
