@@ -82,7 +82,7 @@ def run_once(main: t.Callable[[], t.Optional[tuple[str, t.Any]]], *, print_resul
 
     return Decimal((end - start) / 1_000_000_000) # ns -> s by dividing by 10^9
 
-def run(main: t.Callable[[], t.Optional[tuple[str, t.Any]]], *, skip_on_ci: bool = False) -> t.Optional[t.NoReturn]:
+def run(main: t.Callable[[], t.Optional[tuple[str, t.Any]]], *, skip_on_ci: bool = False, skip_repeated_runs_on_ci: bool = False) -> t.Optional[t.NoReturn]:
     unittest.TestLoader.sortTestMethodsUsing = staticmethod(sort_tests)
     if unittest.main(verbosity=2, exit=False, testRunner=Runner).result.wasSuccessful():
         if skip_on_ci and os.getenv("GITHUB_STEP_SUMMARY"):
@@ -98,6 +98,10 @@ def run(main: t.Callable[[], t.Optional[tuple[str, t.Any]]], *, skip_on_ci: bool
 
         if first_runtime > Decimal(30):
             print(red("Not running multiple benchmarks due to long first runtime."))
+            overall_runtime = first_runtime
+            # benchmarks = 1
+        elif skip_repeated_runs_on_ci:
+            print(red("Not running multiple benchmarks due to manual configuration. This is often due to very large memory usage."))
             overall_runtime = first_runtime
             # benchmarks = 1
         else:

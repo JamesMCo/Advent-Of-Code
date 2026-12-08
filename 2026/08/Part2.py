@@ -85,4 +85,4 @@ class AOC_Tests(unittest.TestCase):
                                        "Password length: 8"]), "edebcaac")
 
 if __name__ == "__main__":
-    run(main)
+    run(main, skip_repeated_runs_on_ci=True)
