@@ -23,8 +23,8 @@
   name:  "Word Pass"
   state: 2
 - day:   9
-  name:  ""
-  state: 0
+  name:  "Peaceful Parlor"
+  state: 1
 - day:   10
   name:  ""
   state: 0
