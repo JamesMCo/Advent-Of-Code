@@ -130,7 +130,7 @@ def solve(puzzle_input: list[str]) -> int:
 
         while are_traces_valid(current_grid) != TraceState.VALID:
             # Run part 1 on the grid
-            current_grid = part1(current_grid.copy())
+            current_grid = part1(current_grid.copy(), disallowed_connections)
 
             # Find disallowed connections (cause an invalid cycle)
             for coord in current_grid:
@@ -143,9 +143,6 @@ def solve(puzzle_input: list[str]) -> int:
                                 disallowed_connections[coord].add(neighbour)
                                 disallowed_connections[neighbour].add(coord)
                             current_grid.remove_edge(coord, neighbour)
-
-            # Run a modified version of part 1, taking into account disallowed connections
-            current_grid = part1(current_grid.copy(), disallowed_connections)
 
             # Repeat until all traces are connected in one cycle
         return current_grid
