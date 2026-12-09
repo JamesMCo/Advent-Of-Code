@@ -74,9 +74,9 @@ def solve(puzzle_input: list[str]) -> int:
     def position_factor(x: int, y: int) -> int:
         return 1 + (x * 1000) + y
 
-    def print_time(current_grid: nx.Graph, coord: tuple[int, int]) -> int:
+    def print_time(coord: tuple[int, int]) -> int:
         x, y = coord
-        connections: list[tuple[int, int]] = list(current_grid[(x, y)])
+        connections: list[tuple[int, int]] = list(traces[(x, y)])
         if len(connections) != 2: # Damaged
             return 0
         elif connections[0][0] == connections[1][0]: # Vertical trace
@@ -94,10 +94,7 @@ def solve(puzzle_input: list[str]) -> int:
         else:
             raise RuntimeError(f"Invalid trace connections at coordinates ({x}, {y}): {connections}")
 
-    def full_print_time(current_grid: nx.Graph) -> int:
-        return sum([print_time(current_grid, coord) for coord in current_grid])
-
-    def part1(current_grid: nx.Graph) -> nx.Graph:
+    def part1(current_grid: nx.Graph, disallowed_connections: defaultdict[tuple[int, int], set[tuple[int, int]]] | None = None) -> nx.Graph:
         changed: bool = True
         while changed:
             changed = False
@@ -108,37 +105,7 @@ def solve(puzzle_input: list[str]) -> int:
                 all_neighbours: list[tuple[int, int]] = list(neighbours.neighbors(coord))
                 not_impossible_connections: list[tuple[int, int]] = [
                     n for n in all_neighbours
-                    if (n in current_grid[coord]) or (len(current_grid[n]) != 2)
-                ]
-                if len(not_impossible_connections) == 2:
-                    for connection in not_impossible_connections:
-                        current_grid.add_edge(coord, connection)
-                    changed = True
-                    continue
-
-                pointing_at_this: list[tuple[int, int]] = [
-                    n for n in all_neighbours
-                    if coord in current_grid[n]
-                ]
-                if len(pointing_at_this) == 2:
-                    for connection in pointing_at_this:
-                        current_grid.add_edge(coord, connection)
-                    changed = True
-                    continue
-        return current_grid
-
-    def part1_avoiding_disallowed(current_grid: nx.Graph, disallowed_connections: defaultdict[tuple[int, int], set[tuple[int, int]]]) -> nx.Graph:
-        changed: bool = True
-        while changed:
-            changed = False
-            for coord in current_grid:
-                if len(current_grid[coord]) == 2:
-                    continue
-
-                all_neighbours: list[tuple[int, int]] = list(neighbours.neighbors(coord))
-                not_impossible_connections: list[tuple[int, int]] = [
-                    n for n in all_neighbours
-                    if (n in current_grid[coord]) or (len(current_grid[n]) != 2 and n not in disallowed_connections[coord])
+                    if (n in current_grid[coord]) or (len(current_grid[n]) != 2 and (disallowed_connections is None or n not in disallowed_connections[coord]))
                 ]
                 if len(not_impossible_connections) == 2:
                     for connection in not_impossible_connections:
@@ -178,15 +145,14 @@ def solve(puzzle_input: list[str]) -> int:
                             current_grid.remove_edge(coord, neighbour)
 
             # Run a modified version of part 1, taking into account disallowed connections
-            current_grid = part1_avoiding_disallowed(current_grid.copy(), disallowed_connections)
+            current_grid = part1(current_grid.copy(), disallowed_connections)
 
             # Repeat until all traces are connected in one cycle
-
         return current_grid
 
     parse_grid()
     traces = reconstruct_grid(traces)
-    return full_print_time(traces)
+    return sum(map(print_time, traces))
 
 def main() -> tuple[str, int]:
     puzzle_input = util.read.as_lines()
