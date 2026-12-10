@@ -26,8 +26,8 @@
   name:  "Peaceful Parlor"
   state: 2
 - day:   10
-  name:  ""
-  state: 0
+  name:  "Icy Expanse"
+  state: 2
 - day:   11
   name:  ""
   state: 0
