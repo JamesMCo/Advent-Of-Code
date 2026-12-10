@@ -43,8 +43,9 @@ def solve(puzzle_input: list[str]) -> int:
     def solve_region(description: list[str]) -> int:
         subregions = parse_region(description)
 
+        distances_to_shelter: list[dict[tuple[int, int], int]] = [nx.single_target_shortest_path_length(graph, target=shelter) for graph, _, shelter in subregions]
         def distance_heuristic(nodes: tuple[tuple[int, int], ...]) -> float:
-            return max(nx.shortest_path_length(graph, source=node, target=shelter) for node, (graph, _, shelter) in zip(nodes, subregions))
+            return max(shortest_path_lengths[node] for node, shortest_path_lengths in zip(nodes, distances_to_shelter))
 
         # A* Search Algorithm, based on pseudocode from Wikipedia (https://en.wikipedia.org/wiki/A*_search_algorithm#Pseudocode)
         def reconstruct_path(came_from: dict[tuple[tuple[int, int], ...], tuple[tuple[int, int], ...]], current: tuple[tuple[int, int], ...]) -> list[tuple[tuple[int, int], ...]]:
