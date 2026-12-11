@@ -29,8 +29,8 @@
   name:  "Icy Expanse"
   state: 2
 - day:   11
-  name:  ""
-  state: 0
+  name:  "Sprawling Warehouse"
+  state: 1
 - day:   12
   name:  ""
   state: 0
