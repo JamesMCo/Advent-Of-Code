@@ -9,20 +9,22 @@ sys.path.append(os.path.abspath("../.."))
 import unittest, util.read
 from util.tests import run
 
+from functools import cache
 import networkx as nx
 
 def solve(puzzle_input: list[str]) -> int:
+    room_width: int = len(puzzle_input[2])
+    room_height: int = puzzle_input[2:].index("")
+
     def parse_room(recursive: list[str], mundane: list[str]) -> tuple[list[str], dict[tuple[int, int], dict[tuple[int, int], int]]]:
-        width: int = len(mundane[0])
-        height: int = len(mundane)
         graph: nx.Graph = nx.Graph()
         for y, row in enumerate(mundane):
             for x, col in enumerate(row):
                 if col == ".":
                     for dx, dy in [(0, 1), (1, 0)]:
-                        if x + dx < width and y + dy < height and mundane[y + dy][x + dx] == ".":
+                        if x + dx < room_width and y + dy < room_height and mundane[y + dy][x + dx] == ".":
                             graph.add_edge((x, y), (x + dx, y + dy))
-        edges: list[tuple[int, int]] = [node for node in graph if node[0] == 0 or node[0] == width - 1 or node[1] == 0 or node[1] == height - 1]
+        edges: list[tuple[int, int]] = [node for node in graph if node[0] == 0 or node[0] == room_width - 1 or node[1] == 0 or node[1] == room_height - 1]
         path_lengths: dict[tuple[int, int], dict[tuple[int, int], int]] = dict(nx.all_pairs_shortest_path_length(graph))
         output: dict[tuple[int, int], dict[tuple[int, int], int]] = {}
         for start in edges:
@@ -36,27 +38,113 @@ def solve(puzzle_input: list[str]) -> int:
         return recursive, output
 
     room_schematics: dict[str, tuple[list[str], dict[tuple[int, int], dict[tuple[int, int], int]]]] = {}
-    i: int = 0
-    while i < len(puzzle_input):
-        header: str = puzzle_input[i][6]
-        i += 2
+    def build_room_schematics():
+        i: int = 0
+        while i < len(puzzle_input):
+            name: str = puzzle_input[i][6]
+            i += 2
 
-        recursive_lines: list[str] = []
-        while puzzle_input[i] != "":
-            recursive_lines.append(puzzle_input[i])
+            recursive_lines: list[str] = []
+            while puzzle_input[i] != "":
+                recursive_lines.append(puzzle_input[i])
+                i += 1
             i += 1
-        i += 1
 
-        mundane_lines: list[str] = []
-        while i < len(puzzle_input) and puzzle_input[i] != "":
-            mundane_lines.append(puzzle_input[i])
-            i += 1
-        i += 2
+            mundane_lines: list[str] = []
+            while i < len(puzzle_input) and puzzle_input[i] != "":
+                mundane_lines.append(puzzle_input[i])
+                i += 1
+            i += 2
 
-        room_schematics[header] = parse_room(recursive_lines, mundane_lines)
-    print(room_schematics)
+            room_schematics[name] = parse_room(recursive_lines, mundane_lines)
+    build_room_schematics()
 
-    return 0
+    @cache
+    def deploy(room_name: str, remaining_depth: int) -> dict[tuple[int, int], dict[tuple[int, int], int]]:
+        if remaining_depth == 0:
+            return room_schematics[room_name][1]
+
+        schematic = room_schematics[room_name][0]
+        graph: nx.Graph = nx.Graph()
+        cells: list[list[dict[tuple[int, int], dict[tuple[int, int], int]]]] = [[deploy(col, remaining_depth-1) for col in row] for row in schematic]
+        for y, row in enumerate(cells):
+            for x, col in enumerate(row):
+                # Filter out cells without a path through them
+                if col != {}:
+                    # Internal connections
+                    for from_node in col:
+                        for to_node in col[from_node]:
+                            graph.add_edge((x, y, from_node), (x, y, to_node), weight=col[from_node][to_node])
+                    # Find connections to neighbouring cells
+                    if x + 1 < len(row):
+                        our_right_edge: list[tuple[int, int]] = []
+                        for node in col:
+                            if node[0] != 0:
+                                our_right_edge.append(node)
+                        for node in row[x + 1]:
+                            if node[0] == 0:
+                                for candidate_ours in our_right_edge:
+                                    if candidate_ours[1] == node[1]:
+                                        graph.add_edge((x, y, candidate_ours), (x + 1, y, node), weight=1)
+                    if y + 1 < len(cells):
+                        our_bottom_edge: list[tuple[int, int]] = []
+                        for node in col:
+                            if node[1] != 0:
+                                our_bottom_edge.append(node)
+                        for node in cells[y + 1][x]:
+                            if node[1] == 0:
+                                for candidate_ours in our_bottom_edge:
+                                    if candidate_ours[0] == node[0]:
+                                        graph.add_edge((x, y, candidate_ours), (x, y + 1, node), weight=1)
+
+        def local_to_global(cell_coordinates: tuple[int, int, tuple[int, int]]) -> tuple[int, int]:
+            return (cell_coordinates[0] * (room_width ** remaining_depth)) + cell_coordinates[2][0], (cell_coordinates[1] * (room_height ** remaining_depth)) + cell_coordinates[2][1]
+
+        path_lengths: dict[tuple[int, int, tuple[int, int]], dict[tuple[int, int, tuple[int, int]], int]] = dict(nx.shortest_path_length(graph, weight="weight"))
+        output: dict[tuple[int, int], dict[tuple[int, int], int]] = {}
+        edges: list[tuple[int, int, tuple[int, int]]] = []
+        for cell in graph:
+            cell_x, cell_y, (cell_innerx, cell_innery) = cell
+
+            # Left edge
+            if cell_x == 0 and cell_innerx == 0:
+                edges.append(cell)
+            # Right edge
+            elif cell_x == room_width - 1 and cell_innerx != 0:
+                edges.append(cell)
+
+            # Top edge
+            if cell_y == 0 and cell_innery == 0:
+                edges.append(cell)
+            # Bottom edge
+            elif cell_y == room_height - 1 and cell_innery != 0:
+                edges.append(cell)
+
+        for start in edges:
+            local_to_global_start: tuple[int, int] = local_to_global(start)
+            output[local_to_global_start] = {}
+            for target in edges:
+                if start == target: continue
+                if target in path_lengths[start]:
+                    output[local_to_global_start][local_to_global(target)] = path_lengths[start][target]
+            if output[local_to_global_start] == {}:
+                del output[local_to_global_start]
+        return output
+
+    total_depth: int = 9
+    overall_room: dict[tuple[int, int], dict[tuple[int, int], int]] = deploy("T", remaining_depth=total_depth)
+    right_edge: int = (room_width ** (total_depth + 1)) - 1
+    shortest_known_distance: int = -1
+    for node in overall_room:
+        if node[0] == 0:
+            for other in overall_room[node]:
+                if other[0] == right_edge:
+                    if shortest_known_distance == -1:
+                        shortest_known_distance = overall_room[node][other]
+                    else:
+                        shortest_known_distance = min(shortest_known_distance, overall_room[node][other])
+
+    return shortest_known_distance
 
 def main() -> tuple[str, int]:
     puzzle_input = util.read.as_lines()
