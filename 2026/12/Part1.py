@@ -9,8 +9,8 @@ sys.path.append(os.path.abspath("../.."))
 import unittest, util.read
 from util.tests import run
 
-from functools import cache
 import networkx as nx
+from tqdm import tqdm, trange
 
 def solve(puzzle_input: list[str]) -> int:
     room_width: int = len(puzzle_input[2])
@@ -59,14 +59,13 @@ def solve(puzzle_input: list[str]) -> int:
             room_schematics[name] = parse_room(recursive_lines, mundane_lines)
     build_room_schematics()
 
-    @cache
-    def deploy(room_name: str, remaining_depth: int) -> dict[tuple[int, int], dict[tuple[int, int], int]]:
-        if remaining_depth == 0:
-            return room_schematics[room_name][1]
+    horizontal_connections_cache: dict[tuple[str, str], list[tuple[int, int]]] = {}
+    vertical_connections_cache: dict[tuple[str, str], list[tuple[int, int]]] = {}
 
+    def build_room_schematics_at_depth(room_name: str, depth: int) -> dict[tuple[int, int], dict[tuple[int, int], int]]:
         schematic = room_schematics[room_name][0]
         graph: nx.Graph = nx.Graph()
-        cells: list[list[dict[tuple[int, int], dict[tuple[int, int], int]]]] = [[deploy(col, remaining_depth-1) for col in row] for row in schematic]
+        cells: list[list[dict[tuple[int, int], dict[tuple[int, int], int]]]] = [[room_schematics[col][1] for col in row] for row in schematic]
         for y, row in enumerate(cells):
             for x, col in enumerate(row):
                 # Filter out cells without a path through them
@@ -77,28 +76,40 @@ def solve(puzzle_input: list[str]) -> int:
                             graph.add_edge((x, y, from_node), (x, y, to_node), weight=col[from_node][to_node])
                     # Find connections to neighbouring cells
                     if x + 1 < len(row):
-                        our_right_edge: list[tuple[int, int]] = []
-                        for node in col:
-                            if node[0] != 0:
-                                our_right_edge.append(node)
-                        for node in row[x + 1]:
-                            if node[0] == 0:
-                                for candidate_ours in our_right_edge:
-                                    if candidate_ours[1] == node[1]:
-                                        graph.add_edge((x, y, candidate_ours), (x + 1, y, node), weight=1)
+                        if schematic[y][x + 1] != {}:
+                            if (schematic[y][x], schematic[y][x + 1]) not in horizontal_connections_cache:
+                                cache_output: list[tuple[int, int]] = []
+                                our_right_edge: list[tuple[int, int]] = []
+                                for node in col:
+                                    if node[0] != 0:
+                                        our_right_edge.append(node)
+                                for node in row[x + 1]:
+                                    if node[0] == 0:
+                                        for candidate_ours in our_right_edge:
+                                            if candidate_ours[1] == node[1]:
+                                                cache_output.append(node)
+                                horizontal_connections_cache[(schematic[y][x], schematic[y][x + 1])] = cache_output
+                            for horizontal_connection in horizontal_connections_cache[(schematic[y][x], schematic[y][x + 1])]:
+                                graph.add_edge((x, y, horizontal_connection), (x + 1, y, (0, horizontal_connection[1])), weight=1)
                     if y + 1 < len(cells):
-                        our_bottom_edge: list[tuple[int, int]] = []
-                        for node in col:
-                            if node[1] != 0:
-                                our_bottom_edge.append(node)
-                        for node in cells[y + 1][x]:
-                            if node[1] == 0:
-                                for candidate_ours in our_bottom_edge:
-                                    if candidate_ours[0] == node[0]:
-                                        graph.add_edge((x, y, candidate_ours), (x, y + 1, node), weight=1)
+                        if schematic[y + 1][x] != {}:
+                            if (schematic[y][x], schematic[y + 1][x]) not in vertical_connections_cache:
+                                cache_output: list[tuple[int, int]] = []
+                                our_bottom_edge: list[tuple[int, int]] = []
+                                for node in col:
+                                    if node[1] != 0:
+                                        our_bottom_edge.append(node)
+                                for node in cells[y + 1][x]:
+                                    if node[1] == 0:
+                                        for candidate_ours in our_bottom_edge:
+                                            if candidate_ours[0] == node[0]:
+                                                cache_output.append(node)
+                                vertical_connections_cache[(schematic[y][x], schematic[y + 1][x])] = cache_output
+                            for vertical_connection in vertical_connections_cache[(schematic[y][x], schematic[y + 1][x])]:
+                                graph.add_edge((x, y, vertical_connection), (x, y, (vertical_connection[0], 0)), weight=1)
 
         def local_to_global(cell_coordinates: tuple[int, int, tuple[int, int]]) -> tuple[int, int]:
-            return (cell_coordinates[0] * (room_width ** remaining_depth)) + cell_coordinates[2][0], (cell_coordinates[1] * (room_height ** remaining_depth)) + cell_coordinates[2][1]
+            return (cell_coordinates[0] * (room_width ** depth)) + cell_coordinates[2][0], (cell_coordinates[1] * (room_height ** depth)) + cell_coordinates[2][1]
 
         path_lengths: dict[tuple[int, int, tuple[int, int]], dict[tuple[int, int, tuple[int, int]], int]] = dict(nx.shortest_path_length(graph, weight="weight"))
         output: dict[tuple[int, int], dict[tuple[int, int], int]] = {}
@@ -131,8 +142,19 @@ def solve(puzzle_input: list[str]) -> int:
                 del output[local_to_global_start]
         return output
 
+
     total_depth: int = 9
-    overall_room: dict[tuple[int, int], dict[tuple[int, int], int]] = deploy("T", remaining_depth=total_depth)
+    for iteration in trange(1, total_depth + 1):
+        new_schematics: dict[str, tuple[list[str], dict[tuple[int, int], dict[tuple[int, int], int]]]] = {}
+        horizontal_connections_cache = {}
+        vertical_connections_cache = {}
+
+        for room, (original_mundane, _) in tqdm(room_schematics.items()):
+            new_schematics[room] = (original_mundane, build_room_schematics_at_depth(room, iteration))
+
+        room_schematics = new_schematics
+
+    overall_room: dict[tuple[int, int], dict[tuple[int, int], int]] = room_schematics["T"][1]
     right_edge: int = (room_width ** (total_depth + 1)) - 1
     shortest_known_distance: int = -1
     for node in overall_room:
