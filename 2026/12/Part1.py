@@ -113,22 +113,29 @@ def solve(puzzle_input: list[str]) -> int:
 
         path_lengths: dict[tuple[int, int, tuple[int, int]], dict[tuple[int, int, tuple[int, int]], int]] = dict(nx.shortest_path_length(graph, weight="weight"))
         output: dict[tuple[int, int], dict[tuple[int, int], int]] = {}
+
+        # Insight from the subreddit suggests that inputs might have been created such that
+        # only the centres of rooms at each depth are be necessary
+        middle_edge_cells: list[tuple[int, int]] = [(0, room_height // 2), (room_width - 1, room_height // 2), (room_width // 2, 0), (room_width // 2, room_height - 1)]
         edges: list[tuple[int, int, tuple[int, int]]] = []
         for cell in graph:
             cell_x, cell_y, (cell_innerx, cell_innery) = cell
 
-            # Left edge
-            if cell_x == 0 and cell_innerx == 0:
-                edges.append(cell)
-            # Right edge
-            elif cell_x == room_width - 1 and cell_innerx != 0:
-                edges.append(cell)
+            # # Left edge
+            # if cell_x == 0 and cell_innerx == 0:
+            #     edges.append(cell)
+            # # Right edge
+            # elif cell_x == room_width - 1 and cell_innerx != 0:
+            #     edges.append(cell)
+            #
+            # # Top edge
+            # if cell_y == 0 and cell_innery == 0:
+            #     edges.append(cell)
+            # # Bottom edge
+            # elif cell_y == room_height - 1 and cell_innery != 0:
+            #     edges.append(cell)
 
-            # Top edge
-            if cell_y == 0 and cell_innery == 0:
-                edges.append(cell)
-            # Bottom edge
-            elif cell_y == room_height - 1 and cell_innery != 0:
+            if (cell_x, cell_y) in middle_edge_cells:
                 edges.append(cell)
 
         for start in edges:
