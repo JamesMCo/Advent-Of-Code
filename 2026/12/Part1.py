@@ -111,9 +111,6 @@ def solve(puzzle_input: list[str]) -> int:
         def local_to_global(cell_coordinates: tuple[int, int, tuple[int, int]]) -> tuple[int, int]:
             return (cell_coordinates[0] * (room_width ** depth)) + cell_coordinates[2][0], (cell_coordinates[1] * (room_height ** depth)) + cell_coordinates[2][1]
 
-        path_lengths: dict[tuple[int, int, tuple[int, int]], dict[tuple[int, int, tuple[int, int]], int]] = dict(nx.shortest_path_length(graph, weight="weight"))
-        output: dict[tuple[int, int], dict[tuple[int, int], int]] = {}
-
         # Insight from the subreddit suggests that inputs might have been created such that
         # only the centres of rooms at each depth are be necessary
         middle_edge_cells: list[tuple[int, int]] = [(0, room_height // 2), (room_width - 1, room_height // 2), (room_width // 2, 0), (room_width // 2, room_height - 1)]
@@ -137,6 +134,22 @@ def solve(puzzle_input: list[str]) -> int:
 
             if (cell_x, cell_y) in middle_edge_cells:
                 edges.append(cell)
+
+        path_lengths: dict[tuple[int, int, tuple[int, int]], dict[tuple[int, int, tuple[int, int]], int]] = {}
+        for source in edges:
+            if source not in path_lengths:
+                path_lengths[source] = {}
+            for target in edges:
+                if source == target: continue
+                if target in path_lengths[source]: continue
+
+                if target not in path_lengths:
+                    path_lengths[target] = {}
+                try:
+                    path_lengths[source][target] = path_lengths[target][source] = nx.shortest_path_length(graph, source=source, target=target, weight="weight")
+                except nx.NetworkXNoPath:
+                    continue
+        output: dict[tuple[int, int], dict[tuple[int, int], int]] = {}
 
         for start in edges:
             local_to_global_start: tuple[int, int] = local_to_global(start)
