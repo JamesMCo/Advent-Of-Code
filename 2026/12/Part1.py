@@ -10,7 +10,6 @@ import unittest, util.read
 from util.tests import run
 
 import networkx as nx
-from tqdm import tqdm, trange
 
 def solve(puzzle_input: list[str]) -> int:
     room_width: int = len(puzzle_input[2])
@@ -83,7 +82,7 @@ def solve(puzzle_input: list[str]) -> int:
                                     if their_from_node[0] == 0:
                                         for candidate_ours in our_right_edge:
                                             if candidate_ours[1] == their_from_node[1]:
-                                                cache_output.append(their_from_node)
+                                                cache_output.append(candidate_ours)
                                 horizontal_connections_cache[(schematic[y][x], schematic[y][x + 1])] = cache_output
                             for horizontal_connection in horizontal_connections_cache[(schematic[y][x], schematic[y][x + 1])]:
                                 graph.add_edge((x, y, horizontal_connection), (x + 1, y, (0, horizontal_connection[1])), weight=1)
@@ -99,7 +98,7 @@ def solve(puzzle_input: list[str]) -> int:
                                     if their_from_node[1] == 0:
                                         for candidate_ours in our_bottom_edge:
                                             if candidate_ours[0] == their_from_node[0]:
-                                                cache_output.append(their_from_node)
+                                                cache_output.append(candidate_ours)
                                 vertical_connections_cache[(schematic[y][x], schematic[y + 1][x])] = cache_output
                             for vertical_connection in vertical_connections_cache[(schematic[y][x], schematic[y + 1][x])]:
                                 graph.add_edge((x, y, vertical_connection), (x, y, (vertical_connection[0], 0)), weight=1)
@@ -114,22 +113,20 @@ def solve(puzzle_input: list[str]) -> int:
         for cell in graph:
             cell_x, cell_y, (cell_innerx, cell_innery) = cell
 
-            # # Left edge
-            # if cell_x == 0 and cell_innerx == 0:
-            #     edges.append(cell)
-            # # Right edge
-            # elif cell_x == room_width - 1 and cell_innerx != 0:
-            #     edges.append(cell)
-            #
-            # # Top edge
-            # if cell_y == 0 and cell_innery == 0:
-            #     edges.append(cell)
-            # # Bottom edge
-            # elif cell_y == room_height - 1 and cell_innery != 0:
-            #     edges.append(cell)
-
             if (cell_x, cell_y) in middle_edge_cells:
-                edges.append(cell)
+                # Left edge
+                if cell_x == 0 and cell_innerx == 0 and cell_innery == room_height // 2:
+                    edges.append(cell)
+                # Right edge
+                elif cell_x == room_width - 1 and cell_innerx == room_width - 1 and cell_innery == room_height // 2:
+                    edges.append(cell)
+
+                # Top edge
+                if cell_y == 0 and cell_innerx == room_width // 2 and cell_innery == 0:
+                    edges.append(cell)
+                # Bottom edge
+                elif cell_y == room_height - 1 and cell_innerx == room_width // 2 and cell_innery == room_height - 1:
+                    edges.append(cell)
 
         path_lengths: dict[tuple[int, int, tuple[int, int]], dict[tuple[int, int, tuple[int, int]], int]] = {}
         for source in edges:
@@ -158,13 +155,13 @@ def solve(puzzle_input: list[str]) -> int:
         return output
 
 
-    total_depth: int = 9
-    for iteration in trange(1, total_depth + 1):
+    total_depth: int = 2
+    for iteration in range(1, total_depth + 1):
         new_schematics: dict[str, tuple[list[str], dict[tuple[tuple[int, int], tuple[int, int]], int]]] = {}
         horizontal_connections_cache = {}
         vertical_connections_cache = {}
 
-        for room, (original_mundane, _) in tqdm(room_schematics.items()):
+        for room, (original_mundane, _) in room_schematics.items():
             new_schematics[room] = (original_mundane, build_room_schematics_at_depth(room, iteration))
 
         room_schematics = new_schematics
@@ -188,7 +185,6 @@ def main() -> tuple[str, int]:
     return "The fewest steps required to get from the leftmost column to the rightmost column is {}.", solve(puzzle_input)
 
 class AOC_Tests(unittest.TestCase):
-    @unittest.skip("")
     def test_ex1(self):
         return self.assertEqual(solve(["Room \"T\":",
                                        "",
